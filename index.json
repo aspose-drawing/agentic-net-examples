@@ -1,0 +1,2369 @@
+{
+  "product": "Aspose.Drawing",
+  "platform": "net",
+  "framework": "net10.0",
+  "package_version": "26.12.0",
+  "total_examples": 520,
+  "total_categories": 8,
+  "last_updated": "2026-12-28",
+  "categories": [
+    {
+      "name": "brushes",
+      "file_count": 149,
+      "examples": [
+        {
+          "file": "apply-a-solid-brush-fill-to-a-shape-render-the-scene-and-save-as-png.cs",
+          "title": "Apply a solid brush fill to a shape, render the scene and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-640x360-bitmap-fill-the-canvas-with-light-coral-using-solidbrush-and-save-as-png.cs",
+          "title": "Create a 640×360 bitmap, fill the canvas with light coral using SolidBrush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-640x360-bitmap-fill-the-canvas-with-light-salmon-using-solidbrush-and-save-as-png.cs",
+          "title": "Create a 640×360 bitmap, fill the canvas with light salmon using SolidBrush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-640x360-bitmap-fill-the-canvas-with-pale-yellow-using-solidbrush-and-save-as-png.cs",
+          "title": "Create a 640×360 bitmap, fill the canvas with pale yellow using SolidBrush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-640x360-bitmap-fill-the-canvas-with-solidbrush-of-light-blue-and-save-as-png.cs",
+          "title": "Create a 640×360 bitmap, fill the canvas with a SolidBrush of light blue and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-640x480-bitmap-fill-the-entire-canvas-with-solidbrush-of-light-gray-and-save-as-png.cs",
+          "title": "Create a 640×480 bitmap, fill the entire canvas with a SolidBrush of light gray and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-flip-transformation-fill-overlapping-shapes-with-gradient-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a flip transformation, fill overlapping shapes with gradient brushes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-gradient-brush-to-a-circle-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a LinearGradientBrush to a circle and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-gradient-brush-to-a-complex-region-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a LinearGradientBrush to a complex region and save as PNG (Graphics.FillRegion) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-gradient-brush-to-a-rounded-rectangle-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a LinearGradientBrush to a rounded rectangle and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-rotation-transform-fill-a-rectangle-with-a-linear-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a rotation transform, fill a rectangle with a linear gradient brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-rotation-transform-fill-a-star-shape-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a rotation transform, fill a star shape with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-scaling-transform-fill-a-custom-path-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a scaling transform, fill a custom path with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-scaling-transform-fill-an-ellipse-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a scaling transform, fill an ellipse with a solid brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-scaling-transformation-before-filling-a-polygon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a scaling transformation before filling a polygon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-scaling-transformation-define-a-closed-wave-shaped-path-fill-it-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a scaling transformation, define a closed wave shaped path, fill it with a solid brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-scaling-transformation-fill-a-rectangle-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a scaling transformation, fill a rectangle with a LinearGradientBrush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-shear-transformation-before-filling-a-rectangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a shear transformation before filling a rectangle with a solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-shear-transformation-fill-a-polygon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a shear transformation, fill a polygon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-solid-brush-to-a-rounded-rectangle-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a solid brush to a rounded rectangle and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-solid-brush-to-a-series-of-concentric-circles-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a solid brush to a series of concentric circles and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-solid-brush-to-the-background-layer-draw-a-foreground-shape-and-save-png.cs",
+          "title": "Create a bitmap, apply a solid brush to the background layer, draw a foreground shape and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-translation-transform-fill-a-custom-path-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a translation transform, fill a custom path with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-translation-transform-fill-a-rounded-rectangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a translation transform, fill a rounded rectangle with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-scaling-before-filling-a-rectangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap apply scaling before filling a rectangle with a solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-combine-solid-and-gradient-brushes-on-overlapping-shapes-and-save-as-png.cs",
+          "title": "Create a bitmap combine solid and gradient brushes on overlapping shapes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-combine-solid-brush-background-with-gradient-brush-foreground-shapes-and-save-as-png.cs",
+          "title": "Create a bitmap combine solid brush background with LinearGradientBrush foreground shapes and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-construct-a-pen-from-a-lineargradientbrush-draw-a-diagonal-line-with-that-pen-and-save-png.cs",
+          "title": "Create a bitmap, construct a pen from a LinearGradientBrush, draw a diagonal line with that pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-clipping-region-fill-shapes-using-brush-objects-and-save-as-png.cs",
+          "title": "Create a bitmap, define a clipping region, fill shapes using brush objects and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-complex-path-fill-it-using-a-pathgradientbrush-with-center-and-surround-colors-and-save-png.cs",
+          "title": "Create a bitmap, draw a complex path, fill it using a PathGradientBrush with center and surround colors and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-complex-polygon-apply-a-pathgradientbrush-with-center-and-surround-colors-for-interior-fill-then-save-png.cs",
+          "title": "Create a bitmap, draw a complex polygon, apply a PathGradientBrush with center and surround colors for interior fill, then save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-rectangle-fill-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, draw a rectangle, fill with a solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-rounded-rectangle-apply-a-customcolor-solid-brush-and-save-png.cs",
+          "title": "Create a bitmap, draw a rounded rectangle, apply a custom-color solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-series-of-circles-fill-each-with-a-pathgradientbrush-with-center-and-surround-colors-and-save-png.cs",
+          "title": "Create a bitmap, draw a series of circles, fill each with a PathGradientBrush with center and surround colors and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-star-shape-fill-it-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, draw a star shape, fill it with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-starburst-shape-fill-it-with-a-linear-gradient-brush-and-save-png.cs",
+          "title": "Create a bitmap, draw a starburst shape, fill it with a linear gradient brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-concentric-circles-fill-alternating-rings-with-solid-brushes-and-save-png.cs",
+          "title": "Create a bitmap, draw concentric circles fill alternating rings with solid brushes and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-background-rectangle-with-a-solid-brush-overlay-linear-gradient-and-save-png.cs",
+          "title": "Create a bitmap, fill a background rectangle with a solid brush overlay linear gradient and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-circle-with-a-gradient-brush-overlay-a-solidbrush-rectangle-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a circle with a PathGradientBrush, overlay a SolidBrush rectangle and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-circular-area-using-a-lineargradientbrush-and-save-png.cs",
+          "title": "Create a bitmap, fill a circular area using a LinearGradientBrush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-circular-sector-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a circular sector with a solid brush and save as PNG (Graphics.FillPie) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-complex-region-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a complex region with a PathGradientBrush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-complex-region-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a complex region with a solid brush and save as PNG (Graphics.FillRegion) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-crescent-shape-using-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a crescent shape using a LinearGradientBrush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-custom-path-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a custom path with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-custom-shape-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a custom shape with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-custom-shape-with-a-solid-brush-overlay-solidbrush-text-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a custom shape with a solid brush overlay SolidBrush text and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-hexagon-with-a-solid-brush-and-save-png.cs",
+          "title": "Create a bitmap, fill a hexagon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-pie-sector-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a pie sector with a solid brush and save as PNG (Graphics.FillPie) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-polygon-using-a-lineargradientbrush-draw-its-outline-with-a-solid-color-pen-and-export-png.cs",
+          "title": "Create a bitmap, fill a polygon using a LinearGradientBrush, draw its outline with a solid color pen and export as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-polygon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a polygon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-polygon-with-a-solid-brush-overlay-gradientfilled-ellipse-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a polygon with a solid brush overlay gradient-filled ellipse and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-polygon-with-solid-brush-render-text-using-font-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a polygon with solid brush, render text using font and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-rectangle-with-a-gradient-brush-overlay-solidbrush-text-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a rectangle with a LinearGradientBrush overlay SolidBrush text and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-rectangle-with-a-linear-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a rectangle with a linear gradient brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-rectangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a rectangle with a solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-rounded-rectangle-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a rounded rectangle with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-rounded-rectangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a rounded rectangle with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-star-shape-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a star shape with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-star-shape-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a star shape with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-triangle-using-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a triangle using a LinearGradientBrush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-triangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a triangle with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-an-ellipse-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill an ellipse with a LinearGradientBrush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-an-ellipse-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill an ellipse with a solid brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-multiple-circles-with-gradient-brushes-combine-them-and-save-as-png.cs",
+          "title": "Create a bitmap, fill multiple circles with gradient brushes combine them and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-multiple-concentric-circles-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, fill multiple concentric circles with a solid brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-multiple-shapes-with-different-gradient-brushes-then-save-as-png.cs",
+          "title": "Create a bitmap, fill multiple shapes with different gradient brushes, then save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-overlapping-ellipses-with-different-solid-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap, fill overlapping ellipses with different solid brushes and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-initialize-graphics-from-it-translate-the-origin-before-filling-a-polygon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, initialize graphics from it translate the origin before filling a polygon with a solid brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-perform-a-shear-transformation-fill-a-pentagon-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, perform a shear transformation, fill a pentagon with a LinearGradientBrush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-rotate-drawing-coordinates-45-degrees-before-filling-a-rectangle-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, rotate drawing coordinates 45 degrees before filling a rectangle with a LinearGradientBrush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-rotate-drawing-coordinates-60-degrees-before-filling-a-hexagon-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, rotate drawing coordinates 60 degrees before filling a hexagon with a PathGradientBrush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-rotate-drawing-coordinates-before-filling-a-closed-custom-path-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, rotate drawing coordinates before filling a closed custom path with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-rotate-drawing-coordinates-before-filling-a-closed-custom-path-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, rotate drawing coordinates before filling a closed custom path with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-rotate-drawing-coordinates-before-filling-a-rounded-rectangle-path-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, rotate drawing coordinates before filling a rounded rectangle path with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-rotate-graphics-coordinates-30-degrees-before-filling-a-star-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, rotate graphics coordinates 30 degrees before filling a star with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-rotate-graphics-coordinates-45-degrees-before-filling-a-closed-path-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, rotate graphics coordinates 45 degrees before filling a closed path with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-a-shear-transformation-before-filling-a-circle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, set a shear transformation before filling a circle with a solid brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-a-translation-before-filling-multiple-overlapping-ellipses-with-solid-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap, set a translation before filling multiple overlapping ellipses with solid brushes and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-coordinate-scaling-before-filling-multiple-overlapping-rectangles-with-solid-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap, set coordinate scaling before filling multiple overlapping rectangles with solid brushes and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-coordinate-scaling-to-2x-before-filling-and-outlining-a-pentagon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, set coordinate scaling to 2x before filling and outlining a pentagon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-rotation-before-filling-a-closed-complex-path-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap set rotation before filling a closed complex path with a PathGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-translate-drawing-coordinates-before-filling-a-rectangle-with-a-linear-gradient-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, translate drawing coordinates before filling a rectangle with a linear gradient brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-translate-drawing-coordinates-before-filling-a-star-shape-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, translate drawing coordinates before filling a star shape with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-translate-the-graphics-origin-by-200-pixels-before-filling-a-circle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, translate the graphics origin by 200 pixels before filling a circle with a solid brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-canvas-draw-a-circle-fill-with-a-pathgradientbrush-with-center-and-surround-colors-save-png.cs",
+          "title": "Create a canvas, draw a circle, fill with a PathGradientBrush with center and surround colors, save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-fill-a-rectangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Create a new bitmap, fill a rectangle with a solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-fill-shapes-using-brush-objects-and-save-as-png.cs",
+          "title": "Create a new bitmap, fill shapes using brush objects and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-apply-a-gradient-brush-to-a-diagonal-rectangle-and-save-as-png.cs",
+          "title": "Generate a bitmap, apply a LinearGradientBrush to a diagonal rectangle and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-apply-a-gradient-brush-to-an-ellipse-and-save-as-png.cs",
+          "title": "Generate a bitmap, apply a LinearGradientBrush to an ellipse and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-apply-solid-brushes-to-multiple-overlapping-rectangles-and-save-the-result-as-png.cs",
+          "title": "Generate a bitmap apply solid brushes to multiple overlapping rectangles and save the result as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-draw-a-diagonal-stripe-fill-it-with-a-pathgradientbrush-with-center-and-surround-colors-and-save-png.cs",
+          "title": "Generate a bitmap, draw a diagonal stripe, fill it with a PathGradientBrush with center and surround colors and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-draw-a-pentagon-fill-it-using-a-linear-gradient-brush-then-save-as-png.cs",
+          "title": "Generate a bitmap, draw a pentagon, fill it using a linear gradient brush, then save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-draw-overlapping-ellipses-fill-each-with-distinct-solid-brushes-and-save-as-png.cs",
+          "title": "Generate a bitmap, draw overlapping ellipses, fill each with distinct solid brushes and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-fill-a-circular-area-with-a-pathgradientbrush-with-center-and-surround-colors-then-save-png.cs",
+          "title": "Generate a bitmap, fill a circular area with a PathGradientBrush with center and surround colors, then save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-fill-a-polygon-with-a-pathgradientbrush-with-center-and-surround-colors-and-save-png.cs",
+          "title": "Generate a bitmap, fill a polygon with a PathGradientBrush with center and surround colors and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-fill-a-polygon-with-a-solid-brush-then-save-as-png.cs",
+          "title": "Generate a bitmap, fill a polygon with a solid brush, then save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-fill-a-rounded-rectangle-with-a-solid-brush-and-save-png.cs",
+          "title": "Generate a bitmap, fill a rounded rectangle with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-fill-a-star-shape-with-a-gradient-brush-then-save-as-png.cs",
+          "title": "Generate a bitmap, fill a star shape with a LinearGradientBrush, then save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-fill-a-starburst-pattern-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Generate a bitmap, fill a starburst pattern with a PathGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-overlay-multiple-shapes-filled-with-solid-brushes-and-save-as-png.cs",
+          "title": "Generate a bitmap, overlay multiple shapes filled with solid brushes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-a-gradientfilled-circle-and-save-as-png.cs",
+          "title": "Generate a bitmap, render a gradient-filled circle and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-a-gradientfilled-ellipse-and-save-as-png.cs",
+          "title": "Generate a bitmap, render a gradient-filled ellipse and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-a-gradientfilled-polygon-and-save-as-png.cs",
+          "title": "Generate a bitmap, render a gradient-filled polygon and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-a-gradientfilled-rectangle-and-save-as-png.cs",
+          "title": "Generate a bitmap, render a gradient-filled rectangle and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-a-gradientfilled-rounded-rectangle-and-save-as-png.cs",
+          "title": "Generate a bitmap, render a gradient-filled rounded rectangle and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-a-gradientfilled-star-and-save-as-png.cs",
+          "title": "Generate a bitmap, render a gradient-filled star and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-new-bitmap-fill-a-shape-using-brush-objects-and-export-as-gif.cs",
+          "title": "Generate a new bitmap, fill a shape using brush objects and export as GIF in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-background-image-fill-a-rectangle-with-solidbrush-of-cyan-color-and-save-as-png.cs",
+          "title": "Load a background image, fill a rectangle with a SolidBrush of cyan color and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-a-linear-gradient-brush-to-a-diagonal-stripe-then-save-as-png.cs",
+          "title": "Load a bitmap, apply a linear gradient brush to a diagonal stripe, then save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-a-pathgradientbrush-with-center-and-surround-colors-to-a-central-square-then-save-png.cs",
+          "title": "Load a bitmap, apply a PathGradientBrush with center and surround colors to a central square, then save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-scaling-05-fill-a-pentagon-with-gradient-brush-render-text-and-save-as-png.cs",
+          "title": "Load a bitmap apply scaling 0.5, fill a pentagon with LinearGradientBrush, render text and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-a-gradientfilled-circle-overlay-solidbrush-text-and-save-as-png.cs",
+          "title": "Load a bitmap, draw a gradient-filled circle overlay SolidBrush text and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-circular-region-with-a-solid-brush-of-custom-opacity-then-save-png.cs",
+          "title": "Load a bitmap, fill a circular region with a solid brush of custom opacity, then save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-custom-path-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Load a bitmap, fill a custom path with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-polygon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Load a bitmap, fill a polygon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-rectangle-with-a-linear-gradient-brush-and-save-as-png.cs",
+          "title": "Load a bitmap, fill a rectangle with a linear gradient brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-star-shape-with-a-linear-gradient-brush-then-save-as-png.cs",
+          "title": "Load a bitmap, fill a star shape with a linear gradient brush, then save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-star-shape-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Load a bitmap, fill a star shape with a solid brush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-triangular-region-with-a-linear-gradient-brush-then-save-as-png.cs",
+          "title": "Load a bitmap, fill a triangular region with a linear gradient brush, then save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-an-ellipse-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Load a bitmap, fill an ellipse with a solid brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-multiple-overlapping-ellipses-with-different-solid-brushes-and-save-as-png.cs",
+          "title": "Load a bitmap, fill multiple overlapping ellipses with different solid brushes and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-rotate-coordinates-30-degrees-fill-a-hexagon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Load a bitmap rotate coordinates 30 degrees, fill a hexagon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-rotate-coordinates-90-degrees-fill-a-rectangle-with-brush-render-text-and-save-as-png.cs",
+          "title": "Load a bitmap rotate coordinates 90 degrees, fill a rectangle with brush, render text and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-translate-10-pixels-fill-an-ellipse-with-gradient-brush-render-text-and-save-as-png.cs",
+          "title": "Load a bitmap translate 10 pixels, fill an ellipse with LinearGradientBrush, render text and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-translate-coordinates-100-pixels-fill-a-circle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Load a bitmap translate coordinates 100 pixels, fill a circle with a solid brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-translate-coordinates-50-pixels-fill-a-rounded-rectangle-with-gradient-brush-and-save-as-png.cs",
+          "title": "Load a bitmap translate coordinates 50 pixels, fill a rounded rectangle with LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-translate-coordinates-fill-a-circle-with-a-solid-brush-render-text-and-save-as-png.cs",
+          "title": "Load a bitmap translate coordinates, fill a circle with a solid brush, render text and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-rotate-drawing-coordinates-before-overlaying-a-gradient-filled-ellipse-and-save-png.cs",
+          "title": "Load a local PNG bitmap, rotate drawing coordinates before overlaying a gradient filled ellipse and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-image-fill-a-region-with-a-gradient-brush-and-save-the-modified-png.cs",
+          "title": "Load a local PNG image, fill a region with a LinearGradientBrush and save the modified PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-image-overlay-a-star-filled-with-a-gradient-brush-and-save-png.cs",
+          "title": "Load a local PNG image, overlay a star filled with a LinearGradientBrush and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-picture-fill-a-rectangular-area-with-solidbrush-of-lime-green-and-save-as-png.cs",
+          "title": "Load a picture, fill a rectangular area with a SolidBrush of lime green and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-picture-fill-a-rectangular-area-with-solidbrush-of-pink-color-and-save-as-png.cs",
+          "title": "Load a picture, fill a rectangular area with a SolidBrush of pink color and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-picture-fill-a-rectangular-area-with-solidbrush-of-teal-color-and-save-as-png.cs",
+          "title": "Load a picture, fill a rectangular area with a SolidBrush of teal color and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-picture-fill-a-rectangular-region-with-solidbrush-of-orange-color-and-save-as-png.cs",
+          "title": "Load a picture, fill a rectangular region with a SolidBrush of orange color and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-bitmap-fill-a-rectangle-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Load an existing bitmap, fill a rectangle with a solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-bitmap-overlay-an-ellipse-filled-with-a-linear-gradient-brush-then-save-png.cs",
+          "title": "Load an existing bitmap, overlay an ellipse filled with a linear gradient brush, then save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-into-a-bitmap-fill-new-shapes-using-brush-objects-and-save-as-png.cs",
+          "title": "Load an existing image into a bitmap, fill new shapes using brush objects and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-png-overlay-an-ellipse-with-a-linear-gradient-brush-and-save-as-png.cs",
+          "title": "Load an existing PNG, overlay an ellipse with a linear gradient brush and save as PNG (Graphics.FillEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-overlay-a-rectangle-filled-with-a-solid-brush-render-additional-text-and-save-as-png.cs",
+          "title": "Load an image, overlay a rectangle filled with a solid brush, render additional text and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-overlay-a-rectangle-with-a-solid-brush-and-save-png.cs",
+          "title": "Load an image, overlay a rectangle with a solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-overlay-a-triangle-filled-with-a-linear-gradient-brush-then-save-as-png.cs",
+          "title": "Load an image, overlay a triangle filled with a linear gradient brush, then save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-overlay-multiple-rectangles-each-with-a-different-solid-brush-and-save-as-png.cs",
+          "title": "Load an image, overlay multiple rectangles each with a different solid brush and save as PNG (Graphics.FillRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-bitmap-combine-multiple-gradient-brushes-on-layered-shapes-and-save-as-png.cs",
+          "title": "Produce a bitmap, combine multiple gradient brushes on layered shapes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-bitmap-fill-a-diagonal-stripe-area-with-a-gradient-brush-and-save-as-png.cs",
+          "title": "Produce a bitmap, fill a diagonal stripe area with a LinearGradientBrush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-bitmap-fill-a-hexagon-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Produce a bitmap, fill a hexagon with a solid brush and save as PNG (Graphics.FillPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-bitmap-use-a-gradient-brush-to-fill-a-path-and-save-as-png.cs",
+          "title": "Produce a bitmap, use a LinearGradientBrush to fill a path and save as PNG (Graphics.FillPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-bitmap-use-a-solid-brush-to-fill-a-diagonal-stripe-pattern-and-save-as-png.cs",
+          "title": "Produce a bitmap, use a solid brush to fill a diagonal stripe pattern and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-new-bitmap-apply-pen-to-draw-line-on-shape-fill-with-brush-objects-save-as-jpeg.cs",
+          "title": "Produce a new bitmap, apply pen to draw line on shape, fill with brush objects, save as JPEG in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Imaging",
+        "System.Drawing.Drawing2D",
+        "System.IO",
+        "System.Drawing.Text",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "Bitmap",
+        "Graphics",
+        "Brush",
+        "SolidBrush",
+        "LinearGradientBrush",
+        "PathGradientBrush",
+        "GraphicsPath",
+        "Color",
+        "ImageFormat",
+        "Pen",
+        "Graphics.FillRectangle",
+        "Graphics.FillEllipse",
+        "Graphics.FillPolygon",
+        "Graphics.FillPath",
+        "Graphics.FillPie",
+        "Graphics.FillRegion",
+        "LinearGradientMode",
+        "Region"
+      ]
+    },
+    {
+      "name": "conversion",
+      "file_count": 28,
+      "examples": [
+        {
+          "file": "load-a-bmp-file-set-coordinate-transformations-before-drawing-an-arc-and-export-as-tiff.cs",
+          "title": "Load a BMP file, set coordinate transformations before drawing an arc and export as TIFF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bmp-graphic-render-text-with-fonts-apply-pen-to-draw-a-line-then-save-as-png.cs",
+          "title": "Load a BMP graphic, render text with fonts, apply pen to draw a line, then save as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bmp-image-render-text-with-fonts-apply-pen-to-draw-a-line-and-export-as-gif.cs",
+          "title": "Load a BMP image, render text with fonts, apply pen to draw a line and export as GIF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bmp-image-set-coordinate-transformations-before-drawing-a-line-with-a-pen-and-save-as-gif.cs",
+          "title": "Load a BMP image, set coordinate transformations before drawing a line with a pen and save as GIF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bmp-picture-fill-a-shape-using-brush-objects-and-store-the-output-as-tiff.cs",
+          "title": "Load a BMP picture, fill a shape using brush objects and store the output as TIFF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-gif-graphic-fill-a-shape-using-brush-objects-render-text-and-save-the-file-as-tiff.cs",
+          "title": "Load a GIF graphic, fill a shape using brush objects, render text and save the file as TIFF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-gif-graphic-render-text-with-fonts-onto-the-image-and-save-it-as-bmp.cs",
+          "title": "Load a GIF graphic, render text with fonts onto the image and save it as BMP (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-gif-image-perform-coordinate-system-transformations-draw-an-arc-fill-a-shape-and-export-as-jpeg.cs",
+          "title": "Load a GIF image, perform coordinate system transformations, draw an arc, fill a shape and export as JPEG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-gif-picture-apply-a-pen-to-draw-a-line-fill-a-shape-and-save-as-png.cs",
+          "title": "Load a GIF picture, apply a pen to draw a line, fill a shape and save as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-gif-picture-draw-an-arc-fill-a-shape-using-brush-objects-and-save-as-tiff.cs",
+          "title": "Load a GIF picture, draw an arc, fill a shape using brush objects and save as TIFF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-draw-a-thick-brown-line-using-pen-width-9-and-save-as-png.cs",
+          "title": "Load a JPEG, draw a thick brown line using pen width 9 and save as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-draw-a-thick-orange-line-using-pen-width-7-and-save-as-png.cs",
+          "title": "Load a JPEG, draw a thick orange line using pen width 7 and save as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-draw-a-thick-purple-line-using-pen-width-8-and-save-as-png.cs",
+          "title": "Load a JPEG, draw a thick purple line using pen width 8 and save as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-draw-a-thick-violet-line-using-pen-width-11-and-save-as-png.cs",
+          "title": "Load a JPEG, draw a thick violet line using pen width 11 and save as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-file-apply-a-pen-to-draw-a-line-then-save-the-edited-bitmap-as-png.cs",
+          "title": "Load a JPEG file, apply a pen to draw a line, then save the edited bitmap as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-file-perform-coordinate-system-transformations-draw-an-arc-fill-a-shape-and-store-as-png.cs",
+          "title": "Load a JPEG file, perform coordinate system transformations, draw an arc, fill a shape and store as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-image-render-text-with-fonts-draw-an-arc-and-export-as-png.cs",
+          "title": "Load a JPEG image, render text with fonts, draw an arc and export as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-image-render-text-with-fonts-perform-coordinate-transformations-and-store-as-gif.cs",
+          "title": "Load a JPEG image, render text with fonts, perform coordinate transformations and store as GIF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-jpeg-image-set-coordinate-transformations-before-filling-a-shape-with-a-brush-and-save-as-bmp.cs",
+          "title": "Load a JPEG image, set coordinate transformations before filling a shape with a brush and save as BMP (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-file-apply-coordinate-transformations-use-a-pen-to-draw-a-line-then-save-as-gif.cs",
+          "title": "Load a PNG file, apply coordinate transformations, use a pen to draw a line, then save as GIF (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-file-draw-an-arc-apply-pen-fill-a-shape-render-text-then-save-as-jpeg.cs",
+          "title": "Load a PNG file, draw an arc, apply pen, fill a shape, render text, then save as JPEG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-image-draw-an-arc-using-graphicsdrawarc-and-save-the-result-as-jpeg.cs",
+          "title": "Load a PNG image, draw an arc using Graphics.DrawArc and save the result as JPEG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-picture-apply-pen-to-draw-a-line-fill-a-shape-and-save-as-jpeg.cs",
+          "title": "Load a PNG picture, apply pen to draw a line, fill a shape and save as JPEG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-picture-fill-a-shape-using-brush-objects-draw-an-arc-and-save-as-bmp.cs",
+          "title": "Load a PNG picture, fill a shape using brush objects, draw an arc and save as BMP (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-tiff-document-perform-coordinate-system-transformations-before-drawing-an-arc-then-save-as-png.cs",
+          "title": "Load a TIFF document, perform coordinate system transformations before drawing an arc, then save as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-tiff-file-apply-a-pen-to-draw-a-line-render-text-and-output-as-png.cs",
+          "title": "Load a TIFF file, apply a pen to draw a line, render text and output as PNG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-tiff-file-set-coordinate-transformations-before-rendering-text-with-fonts-and-save-as-jpeg.cs",
+          "title": "Load a TIFF file, set coordinate transformations before rendering text with fonts and save as JPEG (Image.Save) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-tiff-image-draw-an-arc-apply-coordinate-system-transformations-render-text-and-export-as-bmp.cs",
+          "title": "Load a TIFF image, draw an arc, apply coordinate system transformations, render text and export as BMP (Image.Save) in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Imaging",
+        "System.IO",
+        "System.Drawing.Drawing2D",
+        "System.Drawing.Text"
+      ],
+      "key_apis": [
+        "Bitmap",
+        "Image",
+        "ImageFormat",
+        "Graphics",
+        "Image.FromFile",
+        "Image.Save",
+        "Graphics.FromImage",
+        "PixelFormat",
+        "Pen",
+        "SolidBrush",
+        "Graphics.DrawImage",
+        "Graphics.DrawArc",
+        "Graphics.DrawLine",
+        "Graphics.DrawString",
+        "Graphics.RotateTransform",
+        "Graphics.TranslateTransform",
+        "Graphics.ScaleTransform",
+        "Font"
+      ]
+    },
+    {
+      "name": "graphics",
+      "file_count": 17,
+      "examples": [
+        {
+          "file": "add-multiple-shapes-with-different-pen-colors-render-the-composite-and-store-the-final-png.cs",
+          "title": "Add multiple shapes with different pen colors, render the composite and store the final PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "build-a-fresh-bitmap-fill-a-shape-with-brush-objects-render-text-with-fonts-then-save-as-jpeg.cs",
+          "title": "Build a fresh bitmap, fill a shape with brush objects, render text with fonts, then save as JPEG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "combine-multiple-drawing-elements-into-a-single-scene-render-and-save-the-unified-png.cs",
+          "title": "Combine multiple drawing elements into a single scene render and save the unified PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-shape-with-a-gradient-brush-before-drawing-text-inside-it-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a shape with a LinearGradientBrush before drawing text inside it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-text-using-specific-fonts-draw-shapes-and-save-as-png.cs",
+          "title": "Create a bitmap, render text using specific fonts, draw shapes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-draw-an-arc-using-graphicsdrawarc-fill-a-shape-with-brush-then-save-as-jpeg.cs",
+          "title": "Create a new bitmap, draw an arc using Graphics.DrawArc, fill a shape with brush, then save as JPEG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-render-text-with-fonts-fill-a-shape-using-brush-objects-and-save-as-gif.cs",
+          "title": "Create a new bitmap, render text with fonts, fill a shape using brush objects and save as GIF in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-new-bitmap-draw-an-arc-render-text-fill-a-shape-and-store-as-tiff.cs",
+          "title": "Generate a new bitmap, draw an arc, render text, fill a shape and store as TIFF in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-image-set-coordinate-transformations-before-overlaying-shapes-and-save-the-composed-png.cs",
+          "title": "Load a local PNG image, set coordinate transformations before overlaying shapes and save the composed PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-external-bitmap-rotate-it-overlay-a-rectangle-and-save-the-composite-png.cs",
+          "title": "Load an external bitmap, rotate it overlay a rectangle and save the composite PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-external-image-scale-it-overlay-text-and-save-the-combined-graphic-as-png.cs",
+          "title": "Load an external image, scale it overlay text and save the combined graphic as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-apply-scaling-draw-a-filled-rectangle-over-it-and-save-png.cs",
+          "title": "Load an image apply scaling, draw a filled rectangle over it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-new-bitmap-apply-a-pen-to-draw-a-line-fill-a-shape-and-export-as-tiff.cs",
+          "title": "Produce a new bitmap, apply a pen to draw a line, fill a shape and export as TIFF in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "render-bold-and-italic-text-surround-it-with-a-shape-and-save-the-layout-as-png.cs",
+          "title": "Render bold and italic text surround it with a shape and save the layout as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "render-multiline-text-with-varying-font-sizes-overlay-shapes-and-save-the-composition-as-png.cs",
+          "title": "Render multi-line text with varying font sizes, overlay shapes and save the composition as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "scale-a-loaded-image-overlay-curved-lines-render-and-store-the-final-picture-as-png.cs",
+          "title": "Scale a loaded image overlay curved lines render and store the final picture as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "start-a-new-bitmap-apply-pen-to-draw-line-on-shape-render-text-and-save-as-tiff.cs",
+          "title": "Start a new bitmap, apply pen to draw line on shape, render text and save as TIFF in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Drawing2D",
+        "System.Drawing.Imaging",
+        "System.IO",
+        "System.Drawing.Text"
+      ],
+      "key_apis": [
+        "Graphics",
+        "Bitmap",
+        "Graphics.FromImage",
+        "Graphics.Clear",
+        "Graphics.DrawImage",
+        "Graphics.DrawLine",
+        "Graphics.DrawArc",
+        "Graphics.DrawPath",
+        "Graphics.DrawString",
+        "Graphics.FillRectangle",
+        "Graphics.FillEllipse",
+        "Graphics.DrawRectangle",
+        "Graphics.DrawEllipse",
+        "Graphics.MeasureString",
+        "GraphicsPath",
+        "Pen",
+        "SolidBrush",
+        "ImageFormat"
+      ]
+    },
+    {
+      "name": "images",
+      "file_count": 50,
+      "examples": [
+        {
+          "file": "create-a-bitmap-configure-graphicscompositingmode-draw-text-using-graphicsdrawstring-with-font-and-brush-and-save-as-png.cs",
+          "title": "Create a bitmap configure Graphics.CompositingMode, draw text using Graphics.DrawString with font and brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-clipping-path-draw-an-arc-inside-the-clip-using-pen-and-save-as-png.cs",
+          "title": "Create a bitmap, define a clipping path, draw an arc inside the clip using pen and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-clipping-region-draw-vector-primitives-inside-it-and-save-the-clipped-raster-image-as-png.cs",
+          "title": "Create a bitmap, define a clipping region, draw vector primitives inside it and save the clipped raster image as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-clipping-region-fill-region-with-brush-then-draw-text-and-save-as-png.cs",
+          "title": "Create a bitmap, define a clipping region fill region with brush, then draw text and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-complex-clipping-path-fill-the-clipped-region-with-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, define a complex clipping path, fill the clipped region with brush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-an-arc-with-a-pen-set-compositingmode-to-sourceover-fill-a-shape-using-a-semi-transparent-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, draw an arc with a pen set CompositingMode to SourceOver, fill a shape using a semi transparent brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-overlapping-shapes-with-a-pen-using-semi-transparent-colorfromargb-values-and-sourceover-compositing-and-save-as-png.cs",
+          "title": "Create a bitmap, draw overlapping shapes with a pen using semi transparent Color.FromArgb values and SourceOver compositing and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-enable-alpha-blending-render-text-with-antialiasing-and-save-as-png.cs",
+          "title": "Create a bitmap enable alpha blending, render text with anti-aliasing and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-enable-antialiasing-by-setting-graphicssmoothingmode-fill-a-shape-with-brush-and-save-as-png.cs",
+          "title": "Create a bitmap enable anti-aliasing by setting Graphics.SmoothingMode, fill a shape with brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-complex-region-using-brush-objects-apply-clipping-and-save-as-png.cs",
+          "title": "Create a bitmap fill complex region using brush objects apply clipping and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-initialize-graphics-set-graphicssmoothingmode-draw-text-with-custom-font-and-save-as-png.cs",
+          "title": "Create a bitmap, initialize graphics set Graphics.SmoothingMode, draw text with custom font and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-a-clipping-region-apply-transformations-draw-shapes-and-save-as-png.cs",
+          "title": "Create a bitmap, set a clipping region apply transformations, draw shapes and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-compositingmode-to-sourceover-and-select-compositingquality-fill-a-shape-using-a-brush-with-a-semi-transparent-67ceef8234.cs",
+          "title": "Fill an ellipse with a semi-transparent red SolidBrush using SourceOver compositing and high compositing quality, then save as PNG using Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-graphicssmoothingmode-draw-an-arc-then-apply-graphicsrotatetransform-draw-another-arc-and-save-as-png.cs",
+          "title": "Create a bitmap set Graphics.SmoothingMode, draw an arc, then apply Graphics.RotateTransform, draw another arc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-graphicssmoothingmode-to-antialias-draw-an-arc-with-a-pen-and-save-as-png.cs",
+          "title": "Create a bitmap set Graphics.SmoothingMode to AntiAlias, draw an arc with a pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-graphicssmoothingmode-to-antialias-fill-shape-with-brush-draw-an-arc-with-pen-and-save-as-png.cs",
+          "title": "Create a bitmap set Graphics.SmoothingMode to AntiAlias fill shape with brush, draw an arc with pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-graphicstranslatetransform-before-drawing-multiple-arcs-with-a-pen-and-save-the-translated-arc-image-as-png.cs",
+          "title": "Create a bitmap set Graphics.TranslateTransform before drawing multiple arcs with a pen and save the translated arc image as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-with-given-width-and-height-initialize-graphics-and-save-as-png.cs",
+          "title": "Create a new bitmap with given width and height, initialize graphics and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "define-a-clipping-region-in-a-bitmap-draw-shapes-inside-it-and-save-as-png.cs",
+          "title": "Define a clipping region in a bitmap, draw shapes inside it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "enable-alpha-blending-while-drawing-semitransparent-shapes-on-a-bitmap-then-save-as-png.cs",
+          "title": "Enable alpha blending while drawing semitransparent shapes on a bitmap, then save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-background-clip-drawing-area-to-a-heart-shape-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a background clip drawing area to a heart shape, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-background-clip-drawing-area-to-a-leaf-shape-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a background clip drawing area to a leaf shape, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-background-clip-drawing-area-to-a-star-polygon-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a background clip drawing area to a star polygon, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-background-clip-drawing-area-to-a-star-shape-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a background clip drawing area to a star shape, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-configure-graphicscompositingquality-define-clipping-region-draw-text-inside-and-save-as-png.cs",
+          "title": "Load a bitmap configure Graphics.CompositingQuality define clipping region, draw text inside and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-define-a-clipping-region-using-a-path-draw-text-inside-region-and-save-as-png.cs",
+          "title": "Load a bitmap, define a clipping region using a path, draw text inside region and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-define-a-clipping-region-with-graphicssetclip-draw-text-inside-it-and-save-as-png.cs",
+          "title": "Load a bitmap, define a clipping region with graphicssetclip, draw text inside it and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-set-graphicssmoothingmode-to-antialias-define-clipping-region-fill-area-with-brush-and-save-as-png.cs",
+          "title": "Load a bitmap set Graphics.SmoothingMode to AntiAlias define clipping region fill area with brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-set-graphicssmoothingmode-to-antialias-draw-multiple-arcs-with-pen-and-save-as-png.cs",
+          "title": "Load a bitmap set Graphics.SmoothingMode to AntiAlias, draw multiple arcs with pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-set-compositingmode-to-sourceover-draw-an-arc-with-a-pen-save-the-updated-png-then-dispose-graphics-and-bitmap.cs",
+          "title": "Load a local PNG bitmap set CompositingMode to SourceOver, draw an arc with a pen, save the updated PNG then dispose graphics and bitmap in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-set-compositingmode-to-sourceover-draw-text-using-a-semi-transparent-brush-and-save-the-edited-png.cs",
+          "title": "Load a local PNG bitmap set CompositingMode to SourceOver, draw text using a semi transparent brush and save the edited PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-set-compositingmode-to-sourceover-fill-a-shape-using-a-semi-transparent-brush-and-save-the-updated-png.cs",
+          "title": "Load a local PNG bitmap set CompositingMode to SourceOver, fill a shape using a semi transparent brush and save the updated PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-image-set-compositingmode-to-sourceover-overlay-a-semi-transparent-filled-shape-and-save-the-blended-png.cs",
+          "title": "Load a local PNG image set CompositingMode to SourceOver, overlay a semi transparent filled shape and save the blended PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-photo-clip-drawing-area-to-a-diamond-shape-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a photo clip drawing area to a diamond shape, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-photo-clip-drawing-area-to-a-hexagon-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a photo clip drawing area to a hexagon, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-photo-clip-drawing-area-to-a-parallelogram-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a photo clip drawing area to a parallelogram, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-photo-clip-drawing-area-to-a-trapezoid-fill-with-solidbrush-and-save-as-png.cs",
+          "title": "Load a photo clip drawing area to a trapezoid, fill with SolidBrush and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-photo-clip-drawing-area-to-an-ellipse-with-graphicspath-draw-a-border-and-save-as-png.cs",
+          "title": "Load a photo clip drawing area to an ellipse with GraphicsPath, draw a border and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-bitmap-clip-to-a-circular-region-draw-antialiased-text-inside-and-save-as-png.cs",
+          "title": "Load an existing bitmap clip to a circular region draw anti-aliased text inside and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-bitmap-clip-to-a-circular-region-draw-text-inside-and-save-as-png.cs",
+          "title": "Load an existing bitmap clip to a circular region, draw text inside and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-bitmap-draw-shapes-using-pen-objects-enable-alpha-blending-and-save-as-png.cs",
+          "title": "Load an existing bitmap, draw shapes using pen objects enable alpha blending and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-file-into-a-bitmap-obtain-a-graphics-instance-and-save-as-png.cs",
+          "title": "Load an existing image file into a bitmap obtain a graphics instance and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-into-a-bitmap-set-graphicssmoothingmode-to-antialias-draw-text-with-custom-font-and-save-as-png.cs",
+          "title": "Load an existing image into a bitmap set Graphics.SmoothingMode to AntiAlias, draw text with custom font and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-clip-to-a-rectangular-region-using-graphicspath-draw-text-inside-and-save-as-png.cs",
+          "title": "Load an image clip to a rectangular region using GraphicsPath, draw text inside and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-clip-to-an-elliptical-region-draw-a-border-and-save-as-png.cs",
+          "title": "Load an image clip to an elliptical region, draw a border and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-clip-to-an-elliptical-region-draw-a-colored-border-and-save-as-png.cs",
+          "title": "Load an image clip to an elliptical region, draw a colored border and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-clip-to-an-elliptical-region-draw-a-colored-frame-and-save-as-png.cs",
+          "title": "Load an image clip to an elliptical region, draw a colored frame and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-clip-to-an-elliptical-region-draw-a-colored-outline-and-save-as-png.cs",
+          "title": "Load an image clip to an elliptical region, draw a colored outline and save as PNG (Graphics.SetClip) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-fill-shapes-using-brush-objects-enable-antialiasing-and-save-as-png.cs",
+          "title": "Load an image, fill shapes using brush objects enable anti-aliasing and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-set-graphicscompositingquality-draw-text-with-custom-font-and-brush-and-save-as-png.cs",
+          "title": "Load an image set Graphics.CompositingQuality, draw text with custom font and brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Imaging",
+        "System.Drawing.Drawing2D",
+        "System.IO",
+        "System.Drawing.Text"
+      ],
+      "key_apis": [
+        "Bitmap",
+        "Image",
+        "Graphics",
+        "ImageFormat",
+        "PixelFormat",
+        "Graphics.SetClip",
+        "Graphics.ResetClip",
+        "Graphics.DrawImage",
+        "GraphicsPath",
+        "Region",
+        "CompositingMode",
+        "CompositingQuality",
+        "SmoothingMode",
+        "TextRenderingHint",
+        "SolidBrush",
+        "Color",
+        "Graphics.FillPath",
+        "Graphics.FillRectangle"
+      ]
+    },
+    {
+      "name": "pens",
+      "file_count": 34,
+      "examples": [
+        {
+          "file": "configure-pen-color-and-width-draw-a-thick-line-and-save-the-output-as-png.cs",
+          "title": "Configure pen color and width, draw a thick line and save the output as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-250x250-bitmap-draw-a-thin-black-line-using-pen-width-2-and-save-as-png.cs",
+          "title": "Create a 250×250 bitmap, draw a thin black line using pen width 2 and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-250x250-bitmap-draw-a-thin-gray-line-using-pen-width-3-and-save-as-png.cs",
+          "title": "Create a 250×250 bitmap, draw a thin gray line using pen width 3 and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-250x250-bitmap-draw-a-thin-navy-line-using-pen-width-2-and-save-as-png.cs",
+          "title": "Create a 250×250 bitmap, draw a thin navy line using pen width 2 and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-250x250-bitmap-draw-a-thin-red-line-using-pen-width-1-and-save-as-png.cs",
+          "title": "Create a 250×250 bitmap, draw a thin red line using pen width 1 and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-pen-for-stroke-styling-on-lines-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a pen for stroke styling on lines and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-pen-color-to-green-draw-an-ellipse-covering-the-canvas-and-save-as-png.cs",
+          "title": "Create a bitmap, set pen color to green, draw an ellipse covering the canvas and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-pen-color-to-purple-draw-an-ellipse-with-nonuniform-dimensions-and-save-as-png.cs",
+          "title": "Create a bitmap, set pen color to purple, draw an ellipse with non-uniform dimensions and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-pen-width-to-3-draw-a-horizontal-line-and-save-as-png.cs",
+          "title": "Create a bitmap, set pen width to 3, draw a horizontal line and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-canvas-draw-intersecting-lines-with-varied-pen-widths-and-export-the-pattern-as-png.cs",
+          "title": "Create a canvas draw intersecting lines with varied pen widths and export the pattern as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-fresh-bitmap-apply-a-pen-to-draw-a-line-then-store-the-image-as-jpeg.cs",
+          "title": "Create a fresh bitmap, apply a pen to draw a line, then store the image as JPEG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-local-bitmap-draw-a-line-with-a-pen-and-save-the-bitmap-as-png.cs",
+          "title": "Create a local bitmap, draw a line with a pen and save the bitmap as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-local-bitmap-draw-a-line-with-a-pen-and-save-the-image-as-png.cs",
+          "title": "Create a local bitmap, draw a line with a pen and save the image as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-local-bitmap-draw-a-line-with-a-pen-and-save-the-resulting-png-file.cs",
+          "title": "Create a local bitmap, draw a line with a pen and save the resulting PNG file (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-local-bitmap-draw-an-ellipse-with-a-colored-pen-and-save-as-png.cs",
+          "title": "Create a local bitmap, draw an ellipse with a colored pen and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-pen-set-its-width-and-color-draw-a-circle-with-drawellipse-and-save-as-png.cs",
+          "title": "Create a new pen, set its width and color, draw a circle with DrawEllipse and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-pen-set-width-to-2-draw-multiple-concentric-ellipses-and-save-as-png.cs",
+          "title": "Create a pen set width to 2, draw multiple concentric ellipses and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-a-bitmap-configure-pen-width-and-color-draw-a-diagonal-line-and-an-ellipse-and-save-as-png.cs",
+          "title": "Initialize a bitmap, configure pen width and color, draw a diagonal line and an ellipse and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-graphics-from-a-bitmap-set-pen-color-to-blue-draw-a-vertical-line-and-save-as-png.cs",
+          "title": "Initialize graphics from a bitmap, set pen color to blue, draw a vertical line and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-graphics-from-a-local-bitmap-set-pen-width-draw-a-circle-and-save-as-png.cs",
+          "title": "Initialize graphics from a local bitmap, set pen width, draw a circle and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-graphics-set-pen-color-to-orange-draw-a-centered-circle-and-save-as-png.cs",
+          "title": "Initialize graphics, set pen color to orange, draw a centered circle and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-draw-a-border-with-pen-width-12-and-color-teal-and-save-as-png.cs",
+          "title": "Load a PNG, draw a border with pen width 12 and color teal and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-draw-a-border-with-pen-width-4-and-color-navy-and-save-as-png.cs",
+          "title": "Load a PNG, draw a border with pen width 4 and color navy and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-draw-a-border-with-pen-width-5-and-color-maroon-and-save-as-png.cs",
+          "title": "Load a PNG, draw a border with pen width 5 and color maroon and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-draw-a-border-with-pen-width-6-and-color-olive-and-save-as-png.cs",
+          "title": "Load a PNG, draw a border with pen width 6 and color olive and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-png-draw-a-thick-border-around-it-using-pen-width-10-and-save-as-png.cs",
+          "title": "Load a PNG, draw a thick border around it using pen width 10 and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-external-image-draw-a-circle-around-it-using-a-custom-pen-and-save-png.cs",
+          "title": "Load an external image, draw a circle around it using a custom pen and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-outline-it-with-a-custom-pen-and-export-the-annotated-png.cs",
+          "title": "Load an image outline it with a custom pen and export the annotated PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "set-pen-width-to-10-draw-an-ellipse-on-a-bitmap-and-save-as-png.cs",
+          "title": "Set pen width to 10, draw an ellipse on a bitmap and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "set-pen-width-to-8-draw-a-circle-using-drawellipse-and-save-as-png.cs",
+          "title": "Set pen width to 8, draw a circle using DrawEllipse and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "use-a-pen-to-draw-a-thick-diagonal-line-across-a-bitmap-and-save-as-png.cs",
+          "title": "Use a pen to draw a thick diagonal line across a bitmap and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "use-a-pen-with-a-color-to-draw-overlapping-ellipses-on-a-bitmap-and-save-as-png.cs",
+          "title": "Use a pen with a color to draw overlapping ellipses on a bitmap and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "use-a-pen-with-graphicsdrawline-to-draw-a-diagonal-line-across-a-bitmap-and-save-as-png.cs",
+          "title": "Use a pen with Graphics.DrawLine to draw a diagonal line across a bitmap and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "use-a-pen-with-width-5-to-draw-a-cross-pattern-on-a-bitmap-and-save-as-png.cs",
+          "title": "Use a pen with width 5 to draw a cross pattern on a bitmap and save as PNG in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Imaging",
+        "System.IO",
+        "System.Drawing.Drawing2D",
+        "System.Drawing.Text"
+      ],
+      "key_apis": [
+        "Pen",
+        "Bitmap",
+        "Graphics",
+        "Color",
+        "Graphics.DrawLine",
+        "Graphics.DrawEllipse",
+        "Graphics.DrawRectangle",
+        "Pen.Width",
+        "LineJoin",
+        "SmoothingMode",
+        "Graphics.FromImage",
+        "RectangleF",
+        "ImageFormat",
+        "Graphics.DrawString",
+        "SolidBrush",
+        "Image"
+      ]
+    },
+    {
+      "name": "shapes",
+      "file_count": 104,
+      "examples": [
+        {
+          "file": "add-a-filled-polygon-configure-its-pen-and-brush-render-and-store-the-image-as-png.cs",
+          "title": "Add a filled polygon, configure its pen and brush render and store the image as PNG (Graphics.DrawPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "add-rectangles-and-ellipses-to-the-canvas-then-save-the-composition-as-png.cs",
+          "title": "Add rectangles and ellipses to the canvas, then save the composition as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "build-a-graphicspath-add-three-line-segments-render-it-with-a-pen-and-save-as-png.cs",
+          "title": "Build a GraphicsPath, add three line segments, render it with a pen and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "build-a-path-forming-a-triangle-by-joining-lines-render-it-with-a-pen-and-save-as-png.cs",
+          "title": "Build a path forming a triangle by joining lines, render it with a pen and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "build-a-path-of-four-connected-lines-render-it-with-graphicsdrawpath-and-a-pen-and-save-as-png.cs",
+          "title": "Build a path of four connected lines, render it with Graphics.DrawPath and a pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "construct-a-shape-by-adding-line-segments-to-graphicspath-render-it-with-a-pen-and-save-as-png.cs",
+          "title": "Construct a shape by adding line segments to GraphicsPath, render it with a pen and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-300x300-bitmap-draw-a-polygon-using-drawpath-with-pen-color-yellow-and-save-as-png.cs",
+          "title": "Create a 300×300 bitmap, draw a polygon using DrawPath with pen color yellow and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-300x600-bitmap-draw-a-vertical-line-series-using-drawpath-and-save-as-png.cs",
+          "title": "Create a 300×600 bitmap, draw a vertical line series using DrawPath and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-300x600-bitmap-draw-multiple-vertical-lines-using-drawpath-with-varied-pen-widths-and-save-as-png.cs",
+          "title": "Create a 300×600 bitmap, draw multiple vertical lines using DrawPath with varied pen widths and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-400x200-bitmap-draw-a-filled-triangle-using-graphicspath-and-solidbrush-and-save-as-png.cs",
+          "title": "Create a 400×200 bitmap, draw a filled triangle using GraphicsPath and SolidBrush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-400x400-bitmap-draw-a-filled-decagon-using-graphicspath-and-solidbrush-and-save-as-png.cs",
+          "title": "Create a 400×400 bitmap, draw a filled decagon using GraphicsPath and SolidBrush and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-400x400-bitmap-draw-a-filled-hexagon-using-graphicspath-and-solidbrush-and-save-as-png.cs",
+          "title": "Create a 400×400 bitmap, draw a filled hexagon using GraphicsPath and SolidBrush and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-400x400-bitmap-draw-a-filled-octagon-using-graphicspath-and-solidbrush-and-save-as-png.cs",
+          "title": "Create a 400×400 bitmap, draw a filled octagon using GraphicsPath and SolidBrush and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-400x400-bitmap-draw-a-filled-pentagon-using-graphicspath-and-solidbrush-and-save-as-png.cs",
+          "title": "Create a 400×400 bitmap, draw a filled pentagon using GraphicsPath and SolidBrush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-400x400-bitmap-draw-a-green-line-using-drawpath-and-save-as-png.cs",
+          "title": "Create a 400×400 bitmap, draw a green line using DrawPath and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-450x450-bitmap-draw-multiple-intersecting-lines-with-drawpath-and-varied-pen-colors-and-save-as-png.cs",
+          "title": "Create a 450×450 bitmap, draw multiple intersecting lines with DrawPath and varied pen colors and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x250-bitmap-draw-an-arc-spanning-120-degrees-with-drawarc-and-save-as-png.cs",
+          "title": "Create a 500×250 bitmap, draw an arc spanning 120 degrees with DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x250-bitmap-draw-an-arc-spanning-135-degrees-using-drawarc-and-save-as-png.cs",
+          "title": "Create a 500×250 bitmap, draw an arc spanning 135 degrees using DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x250-bitmap-draw-an-arc-spanning-180-degrees-using-drawarc-and-save-as-png.cs",
+          "title": "Create a 500×250 bitmap, draw an arc spanning 180 degrees using DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x250-bitmap-draw-an-arc-spanning-270-degrees-using-drawarc-and-save-as-png.cs",
+          "title": "Create a 500×250 bitmap, draw an arc spanning 270 degrees using DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x250-bitmap-draw-an-arc-spanning-45-degrees-using-drawarc-and-save-as-png.cs",
+          "title": "Create a 500×250 bitmap, draw an arc spanning 45 degrees using DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x500-bitmap-draw-a-path-consisting-of-lines-and-arcs-using-drawpath-and-save-as-png.cs",
+          "title": "Create a 500×500 bitmap, draw a path consisting of lines and arcs using DrawPath and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x500-bitmap-draw-a-red-rectangle-with-pen-width-5-and-save-as-png.cs",
+          "title": "Create a 500×500 bitmap, draw a red rectangle with pen width 5 and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-500x500-bitmap-draw-lines-arcs-and-bezier-curves-with-drawpath-and-save-as-png.cs",
+          "title": "Create a 500×500 bitmap, draw lines arcs and Bézier curves with DrawPath and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-550x550-bitmap-render-a-series-of-cubic-bezier-segments-using-drawbeziers-with-eight-control-points-and-five-endpoints-in-4014e306a4.cs",
+          "title": "Render four connected cubic Bézier segments on a 550×550 bitmap using Graphics.DrawBeziers with eight control points and five endpoints, then save as PNG using Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-560x560-bitmap-approximate-a-spiral-with-connected-cubic-bezier-segments-using-a-valid-drawbeziers-point-array-and-save-as-png.cs",
+          "title": "Create a 560×560 bitmap approximate a spiral with connected cubic Bézier segments using a valid DrawBeziers point array and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-560x560-bitmap-build-a-heart-outline-from-connected-cubic-bezier-segments-in-a-graphicspath-draw-the-path-with-a-pen-and-save-as-png.cs",
+          "title": "Create a 560×560 bitmap, build a heart outline from connected cubic Bézier segments in a GraphicsPath, draw the path with a pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-560x560-bitmap-draw-a-double-loop-path-from-connected-cubic-bezier-segments-using-a-valid-drawbeziers-point-array-and-save-as-png.cs",
+          "title": "Create a 560×560 bitmap, draw a double loop path from connected cubic Bézier segments using a valid DrawBeziers point array and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-560x560-bitmap-render-a-bezier-curve-forming-a-loop-using-drawbezier-and-save-as-png.cs",
+          "title": "Create a 560×560 bitmap, render a Bézier curve forming a loop using DrawBezier and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-600x400-bitmap-render-a-bezier-curve-that-creates-a-looped-wave-and-save-as-png.cs",
+          "title": "Create a 600×400 bitmap, render a Bézier curve that creates a looped wave and save as PNG (Graphics.DrawBezier) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-600x400-bitmap-render-a-bezier-curve-that-creates-a-smooth-loop-and-save-as-png.cs",
+          "title": "Create a 600×400 bitmap, render a Bézier curve that creates a smooth loop and save as PNG (Graphics.DrawBezier) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-600x400-bitmap-render-a-bezier-curve-that-forms-a-wave-using-drawbezier-and-save-as-png.cs",
+          "title": "Create a 600×400 bitmap, render a Bézier curve that forms a wave using DrawBezier and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-600x400-bitmap-render-a-bezier-curve-with-smooth-sshape-using-drawbezier-and-save-as-png.cs",
+          "title": "Create a 600×400 bitmap, render a Bézier curve with smooth sshape using DrawBezier and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-720x480-bitmap-render-multiple-overlapping-ellipses-with-different-pen-colors-and-save-as-png.cs",
+          "title": "Create a 720×480 bitmap, render multiple overlapping ellipses with different pen colors and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-720x480-bitmap-render-overlapping-ellipses-with-varying-pen-thickness-and-save-as-png.cs",
+          "title": "Create a 720×480 bitmap, render overlapping ellipses with varying pen thickness and save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-build-a-closed-graphicspath-containing-a-bezier-segment-and-a-closing-line-fill-the-enclosed-area-with-a-brush-dra-c914baf190.cs",
+          "title": "Build a closed GraphicsPath with a Bézier segment and closing line, fill its interior, draw its outline, and save as PNG using Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-closed-curve-as-a-graphicspath-construct-a-region-from-the-path-fill-it-with-fillregion-draw-the-outline-2133c9b594.cs",
+          "title": "Create a closed curve with GraphicsPath, fill its Region using Graphics.FillRegion, draw the outline, and save as PNG using Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-closed-curve-from-control-points-fill-it-with-a-brush-using-fillclosedcurve-and-save-as-png.cs",
+          "title": "Create a bitmap, define a closed curve from control points, fill it with a brush using FillClosedCurve and save as PNG (Graphics.DrawClosedCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-closed-path-around-the-area-enclosed-by-intersecting-lines-fill-that-path-with-a-brush-draw-the-lines-and-save-as-png.cs",
+          "title": "Create a bitmap, define a closed path around the area enclosed by intersecting lines fill that path with a brush, draw the lines and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-bezier-spline-with-a-pen-fill-surrounding-area-using-a-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, draw a Bézier spline with a pen fill surrounding area using a brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-cardinal-spline-via-graphics-then-save-as-png.cs",
+          "title": "Create a bitmap, draw a cardinal spline via graphics, then save as PNG (Graphics.DrawCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-rectangle-via-graphics-and-save-as-png.cs",
+          "title": "Create a bitmap, draw a rectangle via graphics and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-an-arc-with-graphics-and-save-as-png.cs",
+          "title": "Create a bitmap, draw an arc with graphics and save as PNG (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-an-ellipse-fill-it-with-brush-render-a-caption-using-font-then-save-as-png.cs",
+          "title": "Create a bitmap, draw an ellipse, fill it with brush, render a caption using font, then save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-an-ellipse-using-graphics-and-save-as-png.cs",
+          "title": "Create a bitmap, draw an ellipse using graphics and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-arcs-and-fill-their-matching-pie-sectors-using-fillpie-with-different-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap draw arcs and fill their matching pie sectors using FillPie with different brushes and save as PNG (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-multiple-arcs-and-fill-their-matching-pie-sectors-using-fillpie-with-different-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap, draw multiple arcs and fill their matching pie sectors using FillPie with different brushes and save as PNG (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-multiple-polygons-with-graphics-fill-them-using-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap, draw multiple polygons with graphics fill them using brushes and save as PNG (Graphics.DrawPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-shapes-with-pen-objects-fill-them-with-brush-objects-and-save-as-png.cs",
+          "title": "Create a bitmap, draw shapes with pen objects fill them with brush objects and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-enable-antialiasing-before-drawing-vector-primitives-and-save-the-raster-result-as-png.cs",
+          "title": "Create a bitmap enable anti-aliasing before drawing vector primitives and save the raster result as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-region-using-fillregion-draw-a-line-with-a-pen-then-save-as-png.cs",
+          "title": "Create a bitmap, fill a region using FillRegion, draw a line with a pen, then save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-region-with-a-brush-draw-a-cardinal-spline-over-it-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a region with a brush, draw a cardinal spline over it and save as PNG (Graphics.DrawCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-fill-a-region-with-a-brush-render-text-inside-it-and-save-as-png.cs",
+          "title": "Create a bitmap, fill a region with a brush, render text inside it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-initialize-graphics-draw-an-arc-with-a-pen-save-as-png-then-dispose-graphics-and-bitmap.cs",
+          "title": "Create a bitmap, initialize graphics, draw an arc with a pen, save as PNG then dispose graphics and bitmap (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-shapes-and-text-then-save-as-png.cs",
+          "title": "Create a bitmap, render shapes and text, then save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-text-with-a-custom-font-draw-a-rectangle-around-it-and-save-as-png.cs",
+          "title": "Create a bitmap, render text with a custom font, draw a rectangle around it and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-use-a-pen-to-draw-a-rectangle-from-connected-line-segments-and-save-as-png.cs",
+          "title": "Create a bitmap, use a pen to draw a rectangle from connected line segments and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-use-a-pen-to-draw-a-star-shape-with-line-segments-and-save-as-png.cs",
+          "title": "Create a bitmap, use a pen to draw a star shape with line segments and save as PNG (Graphics.DrawLines) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-use-a-pen-to-draw-connected-line-segments-forming-a-shape-and-save-as-png.cs",
+          "title": "Create a bitmap, use a pen to draw connected line segments forming a shape and save as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-use-a-pen-to-draw-multiple-rectangles-fill-each-with-a-different-brush-and-save-as-png.cs",
+          "title": "Create a bitmap, use a pen to draw multiple rectangles, fill each with a different brush and save as PNG (Graphics.DrawRectangle) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-use-pen-to-draw-an-arc-then-draw-another-arc-and-save-as-png.cs",
+          "title": "Create a bitmap, use pen to draw an arc, then draw another arc and save as PNG (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-drawing-add-intersecting-curves-configure-pen-styles-and-save-the-artistic-png.cs",
+          "title": "Create a drawing add intersecting curves, configure pen styles and save the artistic PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-graphicspath-add-a-rectangle-using-line-segments-draw-it-with-a-pen-and-save-as-png.cs",
+          "title": "Create a GraphicsPath, add a rectangle using line segments, draw it with a pen and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-local-bitmap-render-a-graphicspath-with-a-pen-and-save-as-png.cs",
+          "title": "Create a local bitmap, render a GraphicsPath with a pen and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-draw-an-arc-apply-a-pen-to-draw-a-line-and-export-as-gif.cs",
+          "title": "Create a new bitmap, draw an arc, apply a pen to draw a line and export as GIF (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-draw-an-arc-fill-a-shape-and-export-as-gif.cs",
+          "title": "Create a new bitmap, draw an arc, fill a shape and export as GIF (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-draw-an-arc-using-graphicsdrawarc-and-save-it-as-png.cs",
+          "title": "Create a new bitmap, draw an arc using Graphics.DrawArc and save it as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-draw-shapes-using-pen-objects-and-save-as-png.cs",
+          "title": "Create a new bitmap, draw shapes using pen objects and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-drawing-canvas-draw-multiple-lines-and-save-the-image-as-png.cs",
+          "title": "Create a new drawing canvas, draw multiple lines and save the image as PNG (Graphics.DrawLine) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-an-800x200-bitmap-render-a-bezier-curve-with-drawbezier-using-four-points-and-save-as-png.cs",
+          "title": "Create an 800×200 bitmap, render a Bézier curve with DrawBezier using four points and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "define-a-complex-path-by-joining-lines-render-it-with-graphicsdrawpath-and-a-pen-and-save-as-png.cs",
+          "title": "Define a complex path by joining lines, render it with Graphics.DrawPath and a pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "define-a-series-of-points-draw-a-smooth-curve-through-them-and-save-as-png.cs",
+          "title": "Define a series of points, draw a smooth curve through them and save as PNG (Graphics.DrawCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "define-points-for-a-polyline-draw-it-with-a-thick-pen-and-export-as-png.cs",
+          "title": "Define points for a polyline, draw it with a thick pen and export as PNG (Graphics.DrawLines) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-a-new-bitmap-draw-an-arc-fill-a-shape-with-a-brush-then-save-as-jpeg.cs",
+          "title": "Initialize a new bitmap, draw an arc, fill a shape with a brush, then save as JPEG (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-a-pen-for-stroke-styling-on-a-closed-curve-and-save-as-png.cs",
+          "title": "Load a bitmap, apply a pen for stroke styling on a closed curve and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-coordinate-transformations-draw-a-bezier-spline-render-text-on-top-then-save-as-png.cs",
+          "title": "Load a bitmap, apply coordinate transformations, draw a Bézier spline, render text on top, then save as PNG (Graphics.DrawBezier) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-a-bezier-spline-using-graphics-and-save-as-png.cs",
+          "title": "Load a bitmap, draw a Bézier spline using graphics and save as PNG (Graphics.DrawBezier) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-a-closed-curve-with-graphics-and-save-as-png.cs",
+          "title": "Load a bitmap, draw a closed curve with graphics and save as PNG (Graphics.DrawClosedCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-an-arc-and-a-bezier-spline-together-then-save-as-png.cs",
+          "title": "Load a bitmap, draw an arc and a Bézier spline together, then save as PNG (Graphics.DrawBezier) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-an-ellipse-with-a-pen-apply-a-brush-for-fill-then-save-as-png.cs",
+          "title": "Load a bitmap, draw an ellipse with a pen, apply a brush for fill, then save as PNG (Graphics.DrawEllipse) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-lines-and-polygons-with-custom-pens-then-save-as-png.cs",
+          "title": "Load a bitmap, draw lines and polygons with custom pens, then save as PNG (Graphics.DrawPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-multiple-lines-and-polygons-with-graphics-then-save-as-png.cs",
+          "title": "Load a bitmap, draw multiple lines and polygons with graphics, then save as PNG (Graphics.DrawPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-draw-polygons-with-custom-pens-fill-them-using-brushes-and-save-as-png.cs",
+          "title": "Load a bitmap draw polygons with custom pens fill them using brushes and save as PNG (Graphics.DrawPolygon) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-defined-region-using-fillregion-and-save-as-png.cs",
+          "title": "Load a bitmap, fill a defined region using FillRegion and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-fill-a-region-using-fillregion-then-draw-a-cardinal-spline-inside-it-and-save-as-png.cs",
+          "title": "Load a bitmap, fill a region using FillRegion, then draw a cardinal spline inside it and save as PNG (Graphics.DrawCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-render-text-with-a-custom-font-then-draw-a-cardinal-spline-around-it-and-save-as-png.cs",
+          "title": "Load a bitmap, render text with a custom font, then draw a cardinal spline around it and save as PNG (Graphics.DrawCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-render-text-with-a-specific-font-then-draw-a-closed-curve-around-it-and-save-as-png.cs",
+          "title": "Load a bitmap, render text with a specific font, then draw a closed curve around it and save as PNG (Graphics.DrawClosedCurve) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-use-a-brush-to-fill-an-ellipse-and-save-as-png.cs",
+          "title": "Load a bitmap, use a brush to fill an ellipse and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-use-a-pen-to-draw-a-bezier-spline-then-render-text-over-it-and-save-as-png.cs",
+          "title": "Load a bitmap, use a pen to draw a Bézier spline, then render text over it and save as PNG (Graphics.DrawBezier) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-add-a-rectangle-to-a-graphicspath-create-a-region-from-that-path-fill-it-with-fillregion-and-a-brush-draw-eb774cb137.cs",
+          "title": "Load a PNG bitmap, create a rectangular Region from a GraphicsPath, fill it using Graphics.FillRegion, draw its outline, and save as PNG using Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-fill-an-elliptical-pie-sector-with-fillpie-fill-a-separate-ellipse-with-fillellipse-draw-their-outlines-wi-fd2a5afd0a.cs",
+          "title": "Load a PNG bitmap, fill an elliptical pie sector with Graphics.FillPie and a separate ellipse with Graphics.FillEllipse, draw their outlines, and save as PNG using Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-draw-a-blue-arc-covering-150-degrees-and-save-as-png.cs",
+          "title": "Load an existing image, draw a blue arc covering 150 degrees and save as PNG (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-draw-a-green-arc-covering-60-degrees-with-drawarc-and-save-as-png.cs",
+          "title": "Load an existing image, draw a green arc covering 60 degrees with DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-draw-a-green-arc-covering-90-degrees-with-drawarc-and-save-as-png.cs",
+          "title": "Load an existing image, draw a green arc covering 90 degrees with DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-draw-a-magenta-arc-covering-200-degrees-and-save-as-png.cs",
+          "title": "Load an existing image, draw a magenta arc covering 200 degrees and save as PNG (Graphics.DrawArc) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-draw-concentric-circles-using-drawpath-and-save-as-png.cs",
+          "title": "Load an existing image, draw concentric circles using DrawPath and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-into-a-bitmap-draw-additional-shapes-with-pen-objects-and-save-as-png.cs",
+          "title": "Load an existing image into a bitmap, draw additional shapes with pen objects and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-image-overlay-a-blue-ellipse-using-solidbrush-fill-and-save-as-png.cs",
+          "title": "Load an existing image, overlay a blue ellipse using SolidBrush fill and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-png-draw-a-series-of-concentric-ellipses-using-drawpath-and-save-as-png.cs",
+          "title": "Load an existing PNG, draw a series of concentric ellipses using DrawPath and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-png-draw-a-thick-magenta-arc-using-drawarc-and-save-as-png.cs",
+          "title": "Load an existing PNG, draw a thick magenta arc using DrawArc and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-png-draw-concentric-circles-using-drawpath-with-varying-pen-colors-and-save-as-png.cs",
+          "title": "Load an existing PNG, draw concentric circles using DrawPath with varying pen colors and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-png-draw-concentric-ellipses-using-drawpath-with-alternating-pen-colors-and-save-as-png.cs",
+          "title": "Load an existing PNG, draw concentric ellipses using DrawPath with alternating pen colors and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-overlay-vector-graphics-onto-it-and-save-as-png.cs",
+          "title": "Load an image, overlay vector graphics onto it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "use-graphicspath-to-create-a-zigzag-shape-draw-it-with-a-pen-and-save-as-png.cs",
+          "title": "Use GraphicsPath to create a zigzag shape, draw it with a pen and save as PNG (Graphics.DrawPath) in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Imaging",
+        "System.Drawing.Drawing2D",
+        "System.IO",
+        "System.Drawing.Text",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "Graphics",
+        "Bitmap",
+        "Pen",
+        "GraphicsPath",
+        "Region",
+        "Graphics.DrawPath",
+        "Graphics.DrawArc",
+        "Graphics.DrawBezier",
+        "Graphics.DrawBeziers",
+        "Graphics.DrawCurve",
+        "Graphics.DrawClosedCurve",
+        "Graphics.DrawPolygon",
+        "Graphics.DrawLines",
+        "Graphics.DrawEllipse",
+        "Graphics.DrawRectangle",
+        "Graphics.FillRegion",
+        "Graphics.FillPie",
+        "Graphics.FillPath",
+        "SolidBrush",
+        "PointF",
+        "ImageFormat"
+      ]
+    },
+    {
+      "name": "text",
+      "file_count": 63,
+      "examples": [
+        {
+          "file": "create-a-350x350-bitmap-render-the-phrase-drawing-demo-with-antialiased-text-and-save-as-png.cs",
+          "title": "Create a 350×350 bitmap, render the phrase drawing demo with anti-aliased text and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-350x350-bitmap-render-the-phrase-graphics-api-with-antialiased-text-and-save-as-png.cs",
+          "title": "Create a 350×350 bitmap, render the phrase graphics API with anti-aliased text and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-350x350-bitmap-render-the-phrase-graphics-demo-with-antialiased-text-and-save-as-png.cs",
+          "title": "Create a 350×350 bitmap, render the phrase graphics demo with anti-aliased text and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-350x350-bitmap-render-the-phrase-sample-graphics-with-antialiased-rendering-and-save-as-png.cs",
+          "title": "Create a 350×350 bitmap, render the phrase sample graphics with anti-aliased rendering and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-350x350-bitmap-render-the-phrase-sample-text-with-antialiased-rendering-and-save-as-png.cs",
+          "title": "Create a 350×350 bitmap, render the phrase sample text with anti-aliased rendering and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-600x300-bitmap-set-textrenderinghint-to-antialiasgridfit-before-drawing-hello-world-with-drawstring-and-save-as-png.cs",
+          "title": "Create a 600×300 bitmap set TextRenderingHint to AntiAliasGridFit before drawing hello world with DrawString and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-access-installed-fonts-draw-a-string-with-a-selected-system-font-and-save-as-png.cs",
+          "title": "Create a bitmap access installed fonts, draw a string with a selected system font and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-text-hinting-mode-before-drawing-then-render-text-using-drawstring-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a text hinting mode before drawing, then render text using DrawString and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-compose-a-text-line-from-separately-positioned-drawstring-calls-with-different-fonts-and-styles-and-save-as-png.cs",
+          "title": "Create a bitmap compose a text line from separately positioned DrawString calls with different fonts and styles and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-compose-colored-text-runs-using-separate-drawstring-calls-with-independently-selected-fonts-and-brushes-and-save-as-png.cs",
+          "title": "Create a bitmap compose colored text runs using separate DrawString calls with independently selected fonts and brushes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-compose-text-from-separately-positioned-drawstring-calls-using-multiple-fonts-and-styles-and-export-png.cs",
+          "title": "Create a bitmap compose text from separately positioned DrawString calls using multiple fonts and styles and export as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-default-hinting-text-sample-enable-grid-fitting-before-drawing-a-second-sample-and-save-as-png.cs",
+          "title": "Create a bitmap, draw a default hinting text sample enable grid fitting before drawing a second sample and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-paragraph-with-line-breaks-applying-consistent-formatting-using-drawstring-and-save-as-png.cs",
+          "title": "Create a bitmap, draw a paragraph with line breaks applying consistent formatting using DrawString and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-a-text-sample-change-textrenderinghint-draw-a-second-sample-with-the-new-setting-and-save-as-png.cs",
+          "title": "Create a bitmap, draw a text sample change TextRenderingHint, draw a second sample with the new setting and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-bold-text-then-draw-italic-text-below-it-and-save-as-png.cs",
+          "title": "Create a bitmap, draw bold text, then draw italic text below it and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-separate-bold-and-italic-text-runs-at-calculated-positions-and-save-as-png.cs",
+          "title": "Create a bitmap, draw separate bold and italic text runs at calculated positions and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-in-one-color-then-draw-another-string-in-a-different-color-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text in one color, then draw another string in a different color and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-using-drawstring-then-change-the-text-color-for-subsequent-text-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text using DrawString, then change the text color for subsequent text and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-using-drawstring-then-overlay-text-with-a-different-font-and-style-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text using DrawString then overlay text with a different font and style and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-with-a-font-size-then-change-size-for-a-second-line-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text with a font size, then change size for a second line and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-with-a-font-then-use-a-system-font-for-next-phrase-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text with a font, then use a system font for next phrase and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-with-a-specific-size-change-size-for-subsequent-text-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text with a specific size change size for subsequent text and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-with-installed-fonts-change-textrenderinghint-draw-another-text-sample-using-the-new-hinting-mode-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text with installed fonts change TextRenderingHint, draw another text sample using the new hinting mode and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-text-with-system-fonts-then-use-a-different-font-for-next-line-and-save-as-png.cs",
+          "title": "Create a bitmap, draw text with system fonts, then use a different font for next line and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-draw-three-separately-positioned-words-with-independent-drawstring-calls-and-different-fonts-and-save-as-png.cs",
+          "title": "Create a bitmap, draw three separately positioned words with independent DrawString calls and different fonts and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-enable-grid-fitting-before-drawing-text-with-an-installed-font-and-save-as-png.cs",
+          "title": "Create a bitmap enable grid fitting before drawing text with an installed font and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-overlay-text-using-custom-fonts-on-a-solid-brush-filled-ellipse-then-save-as-png.cs",
+          "title": "Create a bitmap, overlay text using custom fonts on a solid brush filled ellipse, then save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-a-caption-using-custom-fonts-on-a-gradient-brush-background-then-save-as-png.cs",
+          "title": "Create a bitmap, render a caption using custom fonts on a LinearGradientBrush background, then save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-a-custom-font-label-over-a-gradient-brush-background-and-save-as-png.cs",
+          "title": "Create a bitmap, render a custom font label over a LinearGradientBrush background and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-text-with-a-specific-font-using-graphics-and-save-as-png.cs",
+          "title": "Create a bitmap, render text with a specific font using graphics and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-text-with-specified-fonts-apply-clipping-region-and-save-as-png.cs",
+          "title": "Create a bitmap, render text with specified fonts apply clipping region and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-render-text-with-specified-fonts-enable-antialiasing-and-save-as-png.cs",
+          "title": "Create a bitmap, render text with specified fonts enable anti-aliasing and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-select-textrenderinghint-before-rendering-a-string-with-drawstring-and-save-the-text-image-as-png.cs",
+          "title": "Create a bitmap select TextRenderingHint before rendering a string with DrawString and save the text image as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-graphicstextrenderinghint-before-drawing-text-with-drawstring-and-save-as-png.cs",
+          "title": "Create a bitmap set Graphics.TextRenderingHint before drawing text with DrawString and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-grid-fitting-mode-draw-multiple-lines-of-formatted-text-and-save-as-png.cs",
+          "title": "Create a bitmap set grid fitting mode, draw multiple lines of formatted text and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-text-hinting-mode-via-api-draw-text-and-save-as-png.cs",
+          "title": "Create a bitmap, set text hinting mode via API, draw text and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-specify-grid-fitting-mode-using-api-render-text-and-save-as-png.cs",
+          "title": "Create a bitmap specify grid fitting mode using API, render text and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-use-separate-positioned-drawstring-calls-and-brushes-to-color-individual-characters-and-save-as-png.cs",
+          "title": "Create a bitmap, use separate positioned DrawString calls and brushes to color individual characters and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-canvas-render-multiline-text-with-different-fonts-and-save-as-png.cs",
+          "title": "Create a canvas render multi-line text with different fonts and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-canvas-rotate-text-render-and-export-the-image-as-png.cs",
+          "title": "Create a canvas, rotate text render and export the image as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-new-bitmap-draw-text-using-drawstring-and-save-as-png.cs",
+          "title": "Create a new bitmap, draw text using DrawString and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-an-800x800-bitmap-render-text-with-drawstring-and-set-textrenderinghint-to-antialiasgridfit-and-save-as-png.cs",
+          "title": "Create an 800×800 bitmap, render text with DrawString and set TextRenderingHint to AntiAliasGridFit and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-overlay-text-with-custom-fonts-on-a-solid-brush-rectangle-then-save-as-png.cs",
+          "title": "Generate a bitmap, overlay text with custom fonts on a solid brush rectangle, then save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-a-logo-using-custom-fonts-over-a-gradient-brush-then-save-as-png.cs",
+          "title": "Generate a bitmap, render a logo using custom fonts over a LinearGradientBrush, then save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-render-text-using-a-solid-brush-with-a-specific-font-and-save-as-png.cs",
+          "title": "Generate a bitmap, render text using a solid brush with a specific font and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-set-a-rotation-transform-before-rendering-text-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Generate a bitmap, set a rotation transform before rendering text with a solid brush and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-set-a-scaling-transform-before-rendering-text-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Generate a bitmap, set a scaling transform before rendering text with a solid brush and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-bitmap-set-a-shear-transformation-before-rendering-text-with-a-solid-brush-and-save-as-png.cs",
+          "title": "Generate a bitmap, set a shear transformation before rendering text with a solid brush and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-fresh-bitmap-apply-pen-to-draw-a-line-render-text-with-fonts-and-export-as-png.cs",
+          "title": "Generate a fresh bitmap, apply pen to draw a line, render text with fonts and export as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-a-fresh-bitmap-draw-an-arc-render-text-with-specific-fonts-and-export-as-tiff.cs",
+          "title": "Initialize a fresh bitmap, draw an arc, render text with specific fonts and export as TIFF (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-a-fresh-bitmap-render-text-with-fonts-apply-coordinate-system-transformations-and-save-as-gif.cs",
+          "title": "Initialize a fresh bitmap, render text with fonts, apply coordinate system transformations and save as GIF (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "initialize-a-fresh-bitmap-render-text-with-fonts-draw-an-arc-and-save-as-gif.cs",
+          "title": "Initialize a fresh bitmap, render text with fonts, draw an arc and save as GIF (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-from-file-draw-additional-formatted-text-on-top-using-drawstring-and-save-as-png.cs",
+          "title": "Load a bitmap from file, draw additional formatted text on top using DrawString and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-render-text-using-a-solid-brush-and-save-as-png.cs",
+          "title": "Load a bitmap, render text using a solid brush and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-set-a-scaling-transform-before-rendering-text-with-a-solid-brush-and-save-png.cs",
+          "title": "Load a local PNG bitmap, set a scaling transform before rendering text with a solid brush and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-bitmap-draw-formatted-text-with-specific-font-size-and-color-then-save-as-png.cs",
+          "title": "Load an existing bitmap draw formatted text with specific font size and color, then save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-apply-clipping-region-render-text-inside-it-and-save-as-png.cs",
+          "title": "Load an image apply clipping region, render text inside it and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-file-render-text-with-specific-fonts-and-save-as-png.cs",
+          "title": "Load an image file, render text with specific fonts and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-bitmap-render-a-paragraph-with-custom-fonts-over-a-solid-brush-background-then-save-as-png.cs",
+          "title": "Produce a bitmap, render a paragraph with custom fonts over a solid brush background, then save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-bitmap-render-custom-font-text-over-a-solid-brush-background-and-save-as-png.cs",
+          "title": "Produce a bitmap render custom font text over a solid brush background and save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-new-bitmap-render-text-with-specific-fonts-onto-it-and-save-the-output-as-tiff.cs",
+          "title": "Produce a new bitmap, render text with specific fonts onto it and save the output as TIFF (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "render-text-with-specific-font-size-and-style-then-save-the-drawing-as-png.cs",
+          "title": "Render text with specific font size and style, then save the drawing as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "render-text-with-specified-fonts-onto-a-new-bitmap-then-save-as-png.cs",
+          "title": "Render text with specified fonts onto a new bitmap, then save as PNG (Graphics.DrawString) in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Imaging",
+        "System.Drawing.Text",
+        "System.Drawing.Drawing2D",
+        "System.IO"
+      ],
+      "key_apis": [
+        "Graphics",
+        "Font",
+        "FontFamily",
+        "FontStyle",
+        "GraphicsUnit",
+        "SolidBrush",
+        "Graphics.DrawString",
+        "Graphics.MeasureString",
+        "TextRenderingHint",
+        "InstalledFontCollection",
+        "StringFormat",
+        "StringAlignment",
+        "PointF",
+        "Bitmap",
+        "ImageFormat",
+        "Graphics.TextRenderingHint",
+        "Graphics.SetClip",
+        "Graphics.RotateTransform"
+      ]
+    },
+    {
+      "name": "transformations",
+      "file_count": 75,
+      "examples": [
+        {
+          "file": "apply-a-series-of-coordinate-transformations-to-a-drawing-render-and-save-the-result-as-png.cs",
+          "title": "Apply a series of coordinate transformations to a drawing render and save the result as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "build-a-fresh-bitmap-apply-coordinate-system-transformations-use-pen-to-draw-a-line-and-export-as-jpeg.cs",
+          "title": "Build a fresh bitmap, apply coordinate system transformations, use pen to draw a line and export as JPEG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-450x300-bitmap-translate-drawing-coordinates-by-15-pixels-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Create a 450×300 bitmap, translate drawing coordinates by 15 pixels, draw a rectangle and save as PNG (Graphics.TranslateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-450x300-bitmap-translate-drawing-coordinates-by-20-pixels-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Create a 450×300 bitmap, translate drawing coordinates by 20 pixels, draw a rectangle and save as PNG (Graphics.TranslateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-450x300-bitmap-translate-drawing-coordinates-by-30-pixels-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Create a 450×300 bitmap, translate drawing coordinates by 30 pixels, draw a rectangle and save as PNG (Graphics.TranslateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-450x300-bitmap-translate-drawing-coordinates-by-40-pixels-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Create a 450×300 bitmap, translate drawing coordinates by 40 pixels, draw a rectangle and save as PNG (Graphics.TranslateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-700x500-bitmap-rotate-drawing-coordinates-45-degrees-draw-an-ellipse-and-save-as-png.cs",
+          "title": "Create a 700×500 bitmap, rotate drawing coordinates 45 degrees, draw an ellipse and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-a-global-rotation-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Create a bitmap, apply a global rotation, draw a rectangle and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-affine-transformations-draw-shapes-and-save-as-png.cs",
+          "title": "Create a bitmap apply affine transformations, draw shapes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-coordinate-system-transformations-draw-shapes-and-save-as-png.cs",
+          "title": "Create a bitmap, apply coordinate system transformations, draw shapes and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-coordinate-system-transformations-render-text-and-save-as-png.cs",
+          "title": "Create a bitmap, apply coordinate system transformations, render text and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-coordinate-transformations-before-drawing-a-cardinal-spline-and-save-the-transformed-spline-as-png.cs",
+          "title": "Create a bitmap, apply coordinate transformations before drawing a cardinal spline and save the transformed spline as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-graphicsrotatetransform-to-rotate-canvas-fill-a-shape-using-brush-and-save-as-png.cs",
+          "title": "Create a bitmap apply Graphics.RotateTransform to rotate canvas, fill a shape using brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-graphicstranslatetransform-draw-text-using-graphicsdrawstring-with-font-and-brush-and-save-as-png.cs",
+          "title": "Create a bitmap apply Graphics.TranslateTransform, draw text using Graphics.DrawString with font and brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-graphicstranslatetransform-to-move-origin-set-graphicscompositingquality-fill-shape-with-brush-and-save-as-png.cs",
+          "title": "Create a bitmap apply Graphics.TranslateTransform to move origin set Graphics.CompositingQuality fill shape with brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-apply-world-transformation-rotating-the-entire-scene-180-degrees-draw-shapes-and-save-as-png.cs",
+          "title": "Create a bitmap apply world transformation rotating the entire scene 180 degrees, draw shapes and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-convert-units-to-inches-for-a-shape-draw-it-and-save-as-png.cs",
+          "title": "Create a bitmap convert units to inches for a shape, draw it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-graphicspath-apply-a-custom-shear-matrix-to-the-path-before-drawing-it-and-save-as-png.cs",
+          "title": "Create a bitmap, define a GraphicsPath, apply a custom shear matrix to the path before drawing it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-group-of-shapes-as-graphicspath-objects-translate-their-geometry-before-drawing-the-scene-and-save-as-png.cs",
+          "title": "Create a bitmap, define a group of shapes as GraphicsPath objects, translate their geometry before drawing the scene and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-a-shear-matrix-apply-it-to-a-rectangle-draw-it-and-save-as-png.cs",
+          "title": "Create a bitmap, define a shear matrix, apply it to a rectangle, draw it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-an-ellipse-as-a-graphicspath-transform-its-geometry-with-a-scaling-matrix-before-drawing-and-save-as-png.cs",
+          "title": "Create a bitmap, define an ellipse as a GraphicsPath transform its geometry with a scaling matrix before drawing and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-multiple-graphicspath-objects-translate-and-scale-their-geometry-with-a-matrix-before-drawing-them-and-save-as-png.cs",
+          "title": "Create a bitmap, define multiple GraphicsPath objects translate and scale their geometry with a matrix before drawing them and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-separate-shape-paths-apply-an-individual-rotation-matrix-to-each-path-before-drawing-and-save-as-png.cs",
+          "title": "Create a bitmap, define separate shape paths, apply an individual rotation matrix to each path before drawing and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-define-shape-paths-reflect-their-geometry-across-the-diagonal-using-a-matrix-before-drawing-them-and-save-as-png.cs",
+          "title": "Create a bitmap define shape paths, reflect their geometry across the diagonal using a matrix before drawing them and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-offset-the-drawing-origin-using-graphicstranslatetransform-before-drawing-a-line-from-that-origin-and-save-as-png.cs",
+          "title": "Create a bitmap, offset the drawing origin using Graphics.TranslateTransform before drawing a line from that origin and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-affine-transformations-before-drawing-shapes-with-pen-objects-and-save-the-transformed-drawing-as-png.cs",
+          "title": "Create a bitmap set affine transformations before drawing shapes with pen objects and save the transformed drawing as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-coordinate-transformations-before-filling-shapes-with-brush-objects-and-save-the-output-as-png.cs",
+          "title": "Create a bitmap, set coordinate transformations before filling shapes with brush objects and save the output as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-global-transformation-scaling-objects-by-150-draw-rectangles-and-save-as-png.cs",
+          "title": "Create a bitmap set global transformation scaling objects by 150% draw rectangles and save as PNG (Graphics.ScaleTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-graphics-translation-of-100-pixels-right-draw-a-line-and-save-as-png.cs",
+          "title": "Create a bitmap, set graphics translation of 100 pixels right, draw a line and save as PNG (Graphics.TranslateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-graphicspageunit-to-millimeter-convert-shape-dimensions-from-centimeters-to-millimeters-draw-the-shape-and-save-as-png.cs",
+          "title": "Create a bitmap set Graphics.PageUnit to millimeter convert shape dimensions from centimeters to millimeters, draw the shape and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-the-graphics-coordinate-transform-before-drawing-shapes-and-save-the-transformed-drawing-as-png.cs",
+          "title": "Create a bitmap, set the graphics coordinate transform before drawing shapes and save the transformed drawing as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-set-the-graphics-coordinate-transformation-before-drawing-lines-and-save-the-transformed-line-image-as-png.cs",
+          "title": "Create a bitmap, set the graphics coordinate transformation before drawing lines and save the transformed line image as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-translate-the-graphics-origin-to-the-canvas-center-before-drawing-an-ellipse-and-rectangle-and-save-as-png.cs",
+          "title": "Create a bitmap, translate the graphics origin to the canvas center before drawing an ellipse and rectangle and save as PNG (Graphics.TranslateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-bitmap-use-graphics-method-to-rotate-45-degrees-draw-a-triangle-and-save-as-png.cs",
+          "title": "Create a bitmap, use graphics method to rotate 45 degrees, draw a triangle and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-canvas-apply-rotation-to-a-shape-and-save-the-rotated-image-as-png.cs",
+          "title": "Create a canvas apply rotation to a shape and save the rotated image as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "create-a-landscape-bitmap-set-graphicspageunit-to-pixel-draw-shapes-using-page-coordinates-and-save-as-png.cs",
+          "title": "Create a landscape bitmap set Graphics.PageUnit to pixel, draw shapes using page coordinates and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "define-a-translation-matrix-move-multiple-shapes-render-and-store-the-final-picture-as-png.cs",
+          "title": "Define a translation matrix, move multiple shapes render and store the final picture as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "generate-a-new-bitmap-perform-coordinate-system-transformations-draw-an-arc-fill-a-shape-and-store-as-png.cs",
+          "title": "Generate a new bitmap, perform coordinate system transformations, draw an arc, fill a shape and store as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-both-graphicstranslatetransform-and-graphicsrotatetransform-draw-a-shape-with-pen-and-save-as-png.cs",
+          "title": "Load a bitmap, apply both Graphics.TranslateTransform and Graphics.RotateTransform, draw a shape with pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-coordinate-transformations-before-drawing-a-rectangle-and-save-as-png.cs",
+          "title": "Load a bitmap, apply coordinate transformations before drawing a rectangle and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-apply-graphicstranslatetransform-set-graphicscompositingquality-draw-an-arc-with-pen-and-save-as-png.cs",
+          "title": "Load a bitmap apply Graphics.TranslateTransform set Graphics.CompositingQuality, draw an arc with pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-perform-coordinate-transformations-draw-an-ellipse-and-save-as-png.cs",
+          "title": "Load a bitmap, perform coordinate transformations, draw an ellipse and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-perform-coordinate-transformations-draw-multiple-closed-curves-and-save-as-png.cs",
+          "title": "Load a bitmap, perform coordinate transformations, draw multiple closed curves and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-set-global-transformation-mirroring-objects-horizontally-draw-a-star-and-save-as-png.cs",
+          "title": "Load a bitmap set global transformation mirroring objects horizontally, draw a star and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-use-graphics-to-rotate-30-degrees-draw-multiple-circles-and-save-as-png.cs",
+          "title": "Load a bitmap, use graphics to rotate 30 degrees, draw multiple circles and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-bitmap-use-graphics-to-rotate-90-degrees-globally-draw-a-circle-and-save-as-png.cs",
+          "title": "Load a bitmap, use graphics to rotate 90 degrees globally, draw a circle and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-define-a-circle-as-a-graphicspath-translate-only-that-path-before-drawing-it-onto-the-bitmap-and-save-png.cs",
+          "title": "Load a local PNG bitmap, define a circle as a GraphicsPath, translate only that path before drawing it onto the bitmap and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-define-a-line-path-rotate-and-translate-its-geometry-using-a-matrix-before-drawing-it-and-save-png.cs",
+          "title": "Load a local PNG bitmap, define a line path rotate and translate its geometry using a matrix before drawing it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-define-a-polygon-path-rotate-its-geometry-locally-before-drawing-it-and-save-png.cs",
+          "title": "Load a local PNG bitmap, define a polygon path, rotate its geometry locally before drawing it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-define-a-rectangle-path-apply-a-horizontal-shear-matrix-before-drawing-it-and-save-png.cs",
+          "title": "Load a local PNG bitmap, define a rectangle path, apply a horizontal shear matrix before drawing it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-define-a-rectangle-path-apply-a-local-scaling-matrix-to-only-that-path-before-drawing-it-and-save-png.cs",
+          "title": "Load a local PNG bitmap, define a rectangle path, apply a local scaling matrix to only that path before drawing it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-define-a-rectangle-path-rotate-and-scale-its-geometry-using-a-matrix-before-drawing-it-and-save-png.cs",
+          "title": "Load a local PNG bitmap, define a rectangle path rotate and scale its geometry using a matrix before drawing it and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-scale-graphics-coordinates-by-05-on-a-separate-destination-bitmap-draw-the-source-image-there-and-save-png.cs",
+          "title": "Load a local PNG bitmap, scale graphics coordinates by 0.5 on a separate destination bitmap, draw the source image there and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-set-graphicspageunit-to-pixel-calculate-grid-positions-draw-shapes-at-those-positions-and-save-png.cs",
+          "title": "Load a local PNG bitmap set Graphics.PageUnit to pixel calculate grid positions, draw shapes at those positions and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-set-graphicspageunit-to-point-before-drawing-shapes-positioned-in-points-and-save-png.cs",
+          "title": "Load a local PNG bitmap set Graphics.PageUnit to point before drawing shapes positioned in points and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-bitmap-translate-and-negatively-scale-the-vertical-graphics-axis-on-a-separate-destination-bitmap-draw-the-source-70b87c5f23.cs",
+          "title": "Load a PNG bitmap, translate and negatively scale the vertical graphics axis to flip the image on a destination bitmap, and save as PNG using Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-a-local-png-image-define-a-polygon-path-shear-that-paths-geometry-before-drawing-it-onto-the-bitmap-and-save-png.cs",
+          "title": "Load a local PNG image, define a polygon path shear that paths geometry before drawing it onto the bitmap and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-existing-bitmap-apply-coordinate-system-transformations-draw-vector-graphics-and-save-as-png.cs",
+          "title": "Load an existing bitmap, apply coordinate system transformations, draw vector graphics and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-apply-graphicsrotatetransform-to-rotate-canvas-draw-text-with-font-and-brush-and-save-as-png.cs",
+          "title": "Load an image apply Graphics.RotateTransform to rotate canvas, draw text with font and brush and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-apply-shear-horizontally-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Load an image apply shear horizontally, draw a rectangle and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-apply-shear-transformation-draw-a-polygon-and-save-as-png.cs",
+          "title": "Load an image apply shear transformation, draw a polygon and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-apply-shear-vertically-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Load an image apply shear vertically, draw a rectangle and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-apply-translation-draw-a-border-with-a-pen-and-export-as-png.cs",
+          "title": "Load an image apply translation, draw a border with a pen and export as PNG (Graphics.TranslateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-into-a-bitmap-apply-graphicstranslatetransform-to-shift-origin-draw-an-arc-with-pen-and-save-as-png.cs",
+          "title": "Load an image into a bitmap apply Graphics.TranslateTransform to shift origin, draw an arc with pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-rotate-drawing-coordinates-15-degrees-draw-a-polygon-and-save-as-png.cs",
+          "title": "Load an image, rotate drawing coordinates 15 degrees, draw a polygon and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-rotate-drawing-coordinates-30-degrees-draw-a-polygon-and-save-as-png.cs",
+          "title": "Load an image, rotate drawing coordinates 30 degrees, draw a polygon and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-rotate-drawing-coordinates-60-degrees-draw-a-polygon-and-save-as-png.cs",
+          "title": "Load an image, rotate drawing coordinates 60 degrees, draw a polygon and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-rotate-drawing-coordinates-90-degrees-draw-a-polygon-and-save-as-png.cs",
+          "title": "Load an image, rotate drawing coordinates 90 degrees, draw a polygon and save as PNG (Graphics.RotateTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-scale-drawing-coordinates-by-05-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Load an image, scale drawing coordinates by 0.5, draw a rectangle and save as PNG (Graphics.ScaleTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-set-graphicssmoothingmode-to-antialias-apply-graphicsrotatetransform-draw-an-arc-with-pen-and-save-as-png.cs",
+          "title": "Load an image set Graphics.SmoothingMode to AntiAlias apply Graphics.RotateTransform, draw an arc with pen and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "load-an-image-shift-drawing-coordinates-by-50-pixels-draw-a-rectangle-and-save-as-png.cs",
+          "title": "Load an image shift drawing coordinates by 50 pixels, draw a rectangle and save as PNG in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-new-bitmap-apply-coordinate-system-transformations-draw-a-line-fill-a-shape-then-export-as-tiff.cs",
+          "title": "Produce a new bitmap, apply coordinate system transformations, draw a line, fill a shape, then export as TIFF in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "produce-a-new-bitmap-perform-coordinate-system-transformations-fill-a-shape-using-brush-objects-and-store-as-gif.cs",
+          "title": "Produce a new bitmap, perform coordinate system transformations, fill a shape using brush objects and store as GIF in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "scale-a-set-of-lines-render-the-scene-and-save-the-output-as-png.cs",
+          "title": "Scale a set of lines, render the scene and save the output as PNG (Graphics.ScaleTransform) in Aspose.Drawing for .NET (C#)"
+        },
+        {
+          "file": "start-a-new-bitmap-perform-coordinate-system-transformations-draw-an-arc-fill-a-shape-and-export-as-bmp.cs",
+          "title": "Start a new bitmap, perform coordinate system transformations, draw an arc, fill a shape and export as BMP in Aspose.Drawing for .NET (C#)"
+        }
+      ],
+      "required_namespaces": [
+        "System",
+        "System.Drawing",
+        "System.Drawing.Imaging",
+        "System.Drawing.Drawing2D",
+        "System.IO",
+        "System.Drawing.Text",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "Graphics",
+        "Matrix",
+        "GraphicsPath",
+        "Bitmap",
+        "Graphics.TranslateTransform",
+        "Graphics.RotateTransform",
+        "Graphics.ScaleTransform",
+        "Graphics.Transform",
+        "Graphics.ResetTransform",
+        "Graphics.MultiplyTransform",
+        "Matrix.Translate",
+        "Matrix.Rotate",
+        "Matrix.Scale",
+        "Matrix.Shear",
+        "GraphicsPath.Transform",
+        "MatrixOrder",
+        "Graphics.PageUnit",
+        "GraphicsUnit",
+        "Graphics.DrawImage",
+        "ImageFormat"
+      ]
+    }
+  ]
+}
