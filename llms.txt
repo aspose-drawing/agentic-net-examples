@@ -1,0 +1,91 @@
+# Aspose.Drawing for .NET Examples
+
+> Standalone C# examples for programmatic 2D drawing, graphics rendering, text and raster image processing using Aspose.Drawing for .NET.
+
+Aspose.Drawing for .NET is a managed System.Drawing-compatible graphics library. This repository organizes C# samples by the primary drawing task and is intended for developers, AI coding agents, retrieval-augmented generation systems and automated example-generation workflows.
+
+## Repository metadata
+
+- Product: Aspose.Drawing for .NET
+- NuGet package: `Aspose.Drawing`
+- Platform: .NET
+- Example target: `net10.0`
+- Release target: 26.12.0
+- C# source examples: 520
+- Categories: 8
+- V4 task catalog: 527 task records (separate from source-file count)
+- Last updated: 2026-12-28
+- Repository: https://github.com/aspose-drawing/agentic-net-examples
+- Release branch: https://github.com/aspose-drawing/agentic-net-examples/tree/release/26.12.0
+
+Counts reflect the supplied release snapshot. The generation workflow is intended to build and run each example; the supplied source archive contains no individual validation logs.
+
+## Agent resources
+
+- [README.md](README.md): human overview and getting started.
+- [AGENTS.md](AGENTS.md): repository-wide coding, API usage and validation rules.
+- [index.json](index.json): structured example inventory; select the current category and filename.
+- [LICENSE](LICENSE): example source-code terms.
+- [openapi.json](openapi.json): local generator REST API template (verify actual service contract).
+- [mcp.json](mcp.json): discovery descriptor template; a REST endpoint is not an MCP transport.
+
+## Category directory
+
+| Category | C# files | V4 tasks | Developer intent |
+| --- | --- | --- | --- |
+| [`brushes`](brushes/) | 149 | 152 | Fill geometric shapes, paths and regions with solid colors and gradients in C# |
+| [`conversion`](conversion/) | 28 | 28 | Load, edit and convert PNG, JPEG, BMP, GIF and TIFF images in C# |
+| [`graphics`](graphics/) | 17 | 19 | Create a canvas and combine drawing primitives, fills, source images and text into a raster scene |
+| [`images`](images/) | 50 | 50 | Create and draw bitmap images, clip rendering, control alpha compositing and image quality in C# |
+| [`pens`](pens/) | 34 | 34 | Draw lines, borders and geometric outlines using configurable pen colors and stroke widths |
+| [`shapes`](shapes/) | 104 | 104 | Render rectangles, ellipses, polygons, arcs, cubic Bézier curves and complex graphics paths |
+| [`text`](text/) | 63 | 64 | Draw strings, choose installed fonts, set text rendering hints, measure and lay out text on bitmap images |
+| [`transformations`](transformations/) | 75 | 76 | Apply global coordinate transformations or local path geometry transformations to 2D graphics |
+| **Total** | **520** | **527** | 8 feature categories |
+
+## Category guidance
+
+- [brushes/README.md](brushes/README.md) · [brushes/AGENTS.md](brushes/AGENTS.md): Fill geometric shapes, paths and regions with solid colors and gradients in C#. Core APIs: SolidBrush, LinearGradientBrush, PathGradientBrush, Graphics.FillRectangle, Graphics.FillEllipse, Graphics.FillPolygon, Graphics.FillPath, Graphics.FillRegion.
+- [conversion/README.md](conversion/README.md) · [conversion/AGENTS.md](conversion/AGENTS.md): Load, edit and convert PNG, JPEG, BMP, GIF and TIFF images in C#. Core APIs: Image.FromFile, Bitmap, Graphics.FromImage, Graphics.DrawImage, Image.Save, ImageFormat.
+- [graphics/README.md](graphics/README.md) · [graphics/AGENTS.md](graphics/AGENTS.md): Create a canvas and combine drawing primitives, fills, source images and text into a raster scene. Core APIs: Bitmap, Graphics.FromImage, Graphics.Clear, Graphics.DrawLine, Graphics.DrawRectangle, Graphics.FillEllipse, Graphics.DrawImage, Graphics.DrawString, Graphics.SmoothingMode, Bitmap.Save.
+- [images/README.md](images/README.md) · [images/AGENTS.md](images/AGENTS.md): Create and draw bitmap images, clip rendering, control alpha compositing and image quality in C#. Core APIs: Bitmap, Image.FromFile, Graphics.FromImage, Graphics.DrawImage, Graphics.SetClip, Graphics.ResetClip, CompositingMode, CompositingQuality, InterpolationMode, PixelFormat.
+- [pens/README.md](pens/README.md) · [pens/AGENTS.md](pens/AGENTS.md): Draw lines, borders and geometric outlines using configurable pen colors and stroke widths. Core APIs: Pen, Pen.Color, Pen.Width, Graphics.DrawLine, Graphics.DrawEllipse, Graphics.DrawRectangle, Graphics.DrawPath.
+- [shapes/README.md](shapes/README.md) · [shapes/AGENTS.md](shapes/AGENTS.md): Render rectangles, ellipses, polygons, arcs, cubic Bézier curves and complex graphics paths. Core APIs: Graphics.DrawRectangle, Graphics.DrawEllipse, Graphics.DrawPolygon, Graphics.DrawArc, Graphics.DrawBezier, Graphics.DrawBeziers, Graphics.DrawCurve, GraphicsPath, Graphics.DrawPath, Graphics.FillPath.
+- [text/README.md](text/README.md) · [text/AGENTS.md](text/AGENTS.md): Draw strings, choose installed fonts, set text rendering hints, measure and lay out text on bitmap images. Core APIs: Font, FontFamily, InstalledFontCollection, FontStyle, Graphics.DrawString, Graphics.MeasureString, StringFormat, TextRenderingHint.
+- [transformations/README.md](transformations/README.md) · [transformations/AGENTS.md](transformations/AGENTS.md): Apply global coordinate transformations or local path geometry transformations to 2D graphics. Core APIs: Graphics.TranslateTransform, Graphics.RotateTransform, Graphics.ScaleTransform, Graphics.Transform, Graphics.ResetTransform, Matrix, MatrixOrder, GraphicsPath.Transform.
+
+## Preferred development pattern
+
+1. Create a `Bitmap` or load an `Image`; use a writable destination for drawing.
+2. Obtain a surface with `Graphics.FromImage`.
+3. Draw outlines with `Pen`; fill shapes using `SolidBrush`, gradient brushes, or other verified brush types.
+4. Use `GraphicsPath` for connected geometry, `Font` and `StringFormat` for text, and `Matrix` for affine transformations.
+5. Apply clipping, compositing, smoothing, interpolation and text hints only when needed.
+6. Dispose all owned drawing resources and save via `Bitmap.Save` or `Image.Save` with an explicit `ImageFormat`.
+7. Build, run and validate output dimensions, format and semantics under the installed package before recommending it as validated.
+
+Use `System.Drawing`, `System.Drawing.Drawing2D`, `System.Drawing.Imaging` and `System.Drawing.Text` as needed with the Aspose.Drawing package. Do not add a competing System.Drawing implementation. Fonts, encoders and platform behavior must be verified in the deployment environment.
+
+## Retrieval guidance
+
+Read the root [AGENTS.md](AGENTS.md), locate candidates in [index.json](index.json), follow the category's agent guidance and inspect actual source. Use exact API names, meaningful titles and concise natural search terms; filenames and task counts are discovery signals, not proof of API support or successful validation. Avoid inventing features or claiming pixel-perfect fidelity.
+
+## Product resources
+
+- [Documentation](https://docs.aspose.com/drawing/net/)
+- [API reference](https://reference.aspose.com/drawing/net/)
+- [Product page](https://products.aspose.com/drawing/net/)
+- [NuGet package](https://www.nuget.org/packages/Aspose.Drawing/)
+- [Downloads](https://releases.aspose.com/drawing/net/)
+- [Release notes](https://releases.aspose.com/drawing/net/release-notes/)
+- [Support](https://forum.aspose.com/)
+- [Purchase](https://purchase.aspose.com/buy)
+
+## Related agentic repositories
+
+- [Aspose.Cells for .NET](https://github.com/aspose-cells/agentic-net-examples) — spreadsheet processing.
+- [Aspose.Imaging for .NET](https://github.com/aspose-imaging/agentic-net-examples) — specialized imaging.
+- [Aspose.PDF for .NET](https://github.com/aspose-pdf/agentic-net-examples) — PDF processing.
+- [Aspose.SVG for .NET](https://github.com/aspose-svg) — SVG resources.
+
+The MIT terms for example source code do not grant a commercial Aspose.Drawing product license.

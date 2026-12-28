@@ -1,0 +1,55 @@
+{
+  "name": "Aspose.Drawing for .NET Examples Agent",
+  "description": "Aspose.Drawing for .NET 26.12.0 C# example generation and retrieval discovery template. 520 source examples across 8 drawing categories. Build/runtime checks are required before publication.",
+  "version": "26.12.0",
+  "url": "https://github.com/aspose-drawing/agentic-net-examples.git",
+  "api_base_url": "http://127.0.0.1:7006",
+  "mcp_endpoint": null,
+  "openapi_url": "http://127.0.0.1:7006/openapi.json",
+  "docs_url": "http://127.0.0.1:7006/docs",
+  "capabilities": [
+    "Generate focused C# graphics examples when the Drawing generator service is configured",
+    "Browse existing examples organized by 2D graphics category",
+    "Retrieve category-specific instructions from AGENTS.md",
+    "Programmatically enumerate existing .cs examples via index.json"
+  ],
+  "tools": [
+    {
+      "name": "generate",
+      "description": "Generate a C# Aspose.Drawing example via /generate (template route)"
+    },
+    {
+      "name": "bulk_start",
+      "description": "Start bulk example processing via /bulk-start (template route)"
+    },
+    {
+      "name": "bulk_status",
+      "description": "Check bulk job status via /bulk-status/{job_id} (template route)"
+    },
+    {
+      "name": "run_category",
+      "description": "Run example generation for a category via /run-category (template route)"
+    }
+  ],
+  "product": {
+    "name": "Aspose.Drawing for .NET",
+    "nuget_package": "Aspose.Drawing",
+    "nuget_version": "26.12.0",
+    "target_framework": "net10.0"
+  },
+  "links": {
+    "github": "https://github.com/aspose-drawing/agentic-net-examples.git",
+    "index": "https://github.com/aspose-drawing/agentic-net-examples/blob/release/26.12.0/index.json",
+    "llms_txt": "https://github.com/aspose-drawing/agentic-net-examples/blob/release/26.12.0/llms.txt",
+    "agents_md": "https://github.com/aspose-drawing/agentic-net-examples/blob/release/26.12.0/AGENTS.md",
+    "documentation": "https://docs.aspose.com/drawing/net/",
+    "api_reference": "https://reference.aspose.com/drawing/net/"
+  },
+  "configuration_status": "template-unverified",
+  "service_note": "Local REST API template only. Set mcp_endpoint to a verified MCP endpoint if one is available; verify all REST routes and authentication before deployment.",
+  "catalog": {
+    "total_examples": 520,
+    "total_categories": 8,
+    "last_updated": "2026-12-28"
+  }
+}
