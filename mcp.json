@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aspose-drawing-examples": {
+      "description": "Aspose.Drawing for .NET example-generation discovery template across 520 C# source files in 8 categories. Local REST generator settings inherited from the companion Cells descriptor; configure a verified MCP transport before client use.",
+      "url": "http://127.0.0.1:7006",
+      "type": "http",
+      "endpoint": "http://127.0.0.1:7006/generate"
+    }
+  },
+  "x-configuration-status": "template-unverified",
+  "x-transport-note": "The /generate route is REST, not a verified MCP transport. Replace settings with the actual Drawing MCP server endpoint and required authentication before using an MCP client."
+}
